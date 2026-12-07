@@ -1,0 +1,48 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Pytest & testing caches
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Environments & Virtual Envs
+.venv/
+venv/
+ENV/
+env/
+
+# SQLite WAL and shared memory journals
+*.db-wal
+*.db-shm
+*.sqlite-wal
+*.sqlite-shm
+
+# Embeddings cache (thousands of generated vector files)
+data/embeddings_cache/
+
+# Temporary scratch folder (ignore all except .gitkeep)
+scratch/*
+!scratch/.gitkeep
+
+# IDEs & OS artifacts
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
+
+# Local environment secrets
+.env
+.env.*
+!.env.example
+
+# SQLite databases and backups (schema.sql and data/seeds stay tracked)
+*.db
+*.sqlite
+
+# Embedded third-party git clone inside archive/
+archive/ai-sales-team-claude/
+

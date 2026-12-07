@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Problem Evidence · Reddit Intel</title>
+  <link rel="stylesheet" href="/static/style.css">
+  <style>
+    .insights-wrap { max-width: 1120px; margin: 0 auto; padding: 28px 18px 60px; }
+    .insights-nav { display:flex; gap:10px; flex-wrap:wrap; margin-bottom:26px; }
+    .insights-nav a { color:#94a3b8; border:1px solid #334155; border-radius:8px; padding:7px 11px; text-decoration:none; font-size:.85rem; }
+    .insights-nav a.active { color:#67e8f9; border-color:#06b6d4; }
+    .insights-heading { margin-bottom:18px; }
+    .insights-heading h1 { font-size:1.8rem; margin-bottom:7px; }
+    .insights-heading p, .insights-method { color:#94a3b8; max-width:800px; }
+    .insights-toolbar { display:flex; gap:14px; align-items:center; flex-wrap:wrap; margin:20px 0; }
+    .insights-toolbar select, .evidence-review select, .evidence-review input { background:#0f172a; color:#f8fafc; border:1px solid #334155; border-radius:7px; padding:7px; }
+    .insights-summary { border:1px solid #334155; background:#0f172a; border-radius:12px; padding:14px; margin-bottom:18px; color:#cbd5e1; }
+    .insight-list { display:grid; gap:16px; }
+    .insight-card { border:1px solid #334155; background:#0f172a; border-radius:14px; padding:18px; }
+    .insight-card h2 { font-size:1.2rem; margin-bottom:6px; }
+    .insight-metrics { display:flex; gap:8px; flex-wrap:wrap; margin:12px 0; }
+    .insight-metrics span { background:#1e293b; border:1px solid #334155; border-radius:20px; padding:4px 9px; color:#cbd5e1; font-size:.78rem; }
+    .insight-card p { color:#94a3b8; font-size:.88rem; }
+    .insight-card details { margin-top:14px; }
+    .insight-card summary { color:#67e8f9; cursor:pointer; }
+    .evidence { border-top:1px solid #334155; padding:13px 0; }
+    .evidence:first-of-type { margin-top:10px; }
+    .evidence a { color:#7dd3fc; }
+    .evidence-meta { color:#94a3b8; font-size:.76rem; margin:5px 0; }
+    .evidence blockquote { border-left:3px solid #64748b; padding-left:11px; color:#e2e8f0; font-size:.85rem; margin:8px 0; }
+    .evidence-review { display:flex; gap:7px; flex-wrap:wrap; align-items:center; }
+    .evidence-review input { flex:1; min-width:220px; }
+    .evidence-review button { background:#155e75; color:#ecfeff; border:0; border-radius:7px; padding:7px 11px; cursor:pointer; }
+    .evidence-review button:hover { background:#0e7490; }
+    .evidence-review .result { color:#86efac; font-size:.78rem; }
+    @media (max-width:640px) { .insights-heading h1 { font-size:1.45rem; } }
+  </style>
+</head>
+<body>
+  <main class="insights-wrap">
+    <nav class="insights-nav" aria-label="Project navigation">
+      <a href="/">Opportunity Radar</a>
+      <a href="/career-intel">Career & Side Hustles</a>
+      <a href="/buyer-validation">Lead Dispatch Lab</a>
+      <a href="/problem-insights" class="active">Problem Evidence</a>
+    </nav>
+    <header class="insights-heading">
+      <h1>What problems keep appearing?</h1>
+      <p>Source-linked first-person problem statements from business communities. Use these to choose interviews and small paid tests. A repeated post pattern is not proof that anyone will buy a product.</p>
+    </header>
+    <div class="insights-toolbar">
+      <label for="window-days">Research window</label>
+      <select id="window-days" onchange="loadInsights()">
+        <option value="30">30 days</option>
+        <option value="90" selected>90 days</option>
+        <option value="180">180 days</option>
+      </select>
+      <span id="loading-state" role="status" style="color:#94a3b8;font-size:.83rem;"></span>
+    </div>
+    <div class="insights-summary" id="insights-summary">Loading evidence...</div>
+    <section class="insight-list" id="insight-list" aria-label="Problem themes"></section>
+  </main>
+  <script>
+    function html(value) {
+      return String(value ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+    }
+    async function loadInsights() {
+      const days = document.getElementById('window-days').value;
+      document.getElementById('loading-state').textContent = 'Extracting candidate statements...';
+      try {
+        const response = await fetch(`/api/problem-insights?days=${days}`);
+        if (!response.ok) throw new Error('Request failed');
+        const data = await response.json();
+        document.getElementById('insights-summary').innerHTML = `<strong>${data.posts_scanned.toLocaleString()} posts</strong> in the ${data.window_days}-day window; ${data.posts_after_noise_filter.toLocaleString()} remained after subreddit, duplicate, and seller filters. Theme counts below are candidate statements from independent authors. Price evidence and comment coverage are shown separately. All excerpts need human review.`;
+        document.getElementById('insight-list').innerHTML = (data.insights || []).map(theme => `
+          <article class="insight-card">
+            <h2>${html(theme.title)}</h2>
+            <p>${theme.evidence_level === 'HUMAN_REVIEWED_REPETITION' ? 'At least two independent sources have been marked relevant.' : theme.evidence_level === 'DISMISSED' ? 'All candidates were marked irrelevant.' : theme.evidence_level === 'PARTIALLY_REVIEWED' ? 'Partially reviewed. Check the remaining sources.' : theme.candidate_posts ? 'Candidate pattern. Review the excerpts before treating this as a finding.' : 'No qualifying first-person statements found in this window.'}</p>
+            <div class="insight-metrics">
+              <span>${theme.candidate_posts} candidate posts</span>
+              <span>${theme.independent_authors} authors</span>
+              <span>${theme.business_posts} business posts</span>
+              <span>${theme.practitioner_posts} practitioner posts</span>
+              <span>${theme.self_reported_spend_posts} possible spend mentions</span>
+              <span>${theme.workaround_posts} possible workarounds</span>
+              <span>${theme.posts_with_comments_ingested} threads with comments ingested</span>
+              <span>${theme.reviewed_relevant_authors} authors marked relevant</span>
+              <span>${theme.dismissed_posts} posts dismissed</span>
+            </div>
+            <p><strong>Ask next:</strong> ${html(theme.next_question)}</p>
+            ${theme.sources.length ? `<details><summary>Review ${theme.sources.length} source posts</summary>
+              ${theme.sources.map(source => `<div class="evidence">
+                <a href="${html(source.url)}" target="_blank" rel="noopener noreferrer">${html(source.title)}</a>
+                <div class="evidence-meta">r/${html(source.subreddit)} · ${new Date(source.created_utc * 1000).toLocaleDateString()} · ${source.source_type === 'BUSINESS_POST' ? 'Business community' : 'Technical practitioner'} · ${source.comments_ingested} comments ingested</div>
+                <blockquote>${html(source.quote)}</blockquote>
+                <div class="evidence-review">
+                  <select id="verdict-${theme.id}-${source.id}" aria-label="Relevance for ${html(source.title)}">
+                    <option value="">Not reviewed</option>
+                    <option value="RELEVANT" ${source.review?.verdict === 'RELEVANT' ? 'selected' : ''}>Relevant to theme</option>
+                    <option value="NOT_RELEVANT" ${source.review?.verdict === 'NOT_RELEVANT' ? 'selected' : ''}>Not relevant</option>
+                  </select>
+                  <input id="notes-${theme.id}-${source.id}" type="text" maxlength="2000" placeholder="What did you verify?" value="${html(source.review?.notes || '')}">
+                  <button onclick="saveReview('${theme.id}', '${source.id}')">Save review</button>
+                  <span class="result" id="result-${theme.id}-${source.id}" aria-live="polite"></span>
+                </div>
+              </div>`).join('')}
+            </details>` : ''}
+          </article>`).join('');
+        document.getElementById('loading-state').textContent = '';
+      } catch (error) {
+        document.getElementById('loading-state').textContent = 'Could not extract evidence.';
+      }
+    }
+    async function saveReview(themeId, postId) {
+      const verdict = document.getElementById(`verdict-${themeId}-${postId}`).value;
+      const notes = document.getElementById(`notes-${themeId}-${postId}`).value;
+      const result = document.getElementById(`result-${themeId}-${postId}`);
+      if (!verdict) { result.textContent = 'Choose a verdict.'; return; }
+      try {
+        const response = await fetch(`/api/problem-insights/${themeId}/${postId}/review`, {
+          method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify({verdict, notes})
+        });
+        const data = await response.json();
+        result.textContent = response.ok ? 'Saved. Refresh to update theme totals.' : (data.error || 'Could not save');
+      } catch (error) { result.textContent = 'Could not save'; }
+    }
+    document.addEventListener('DOMContentLoaded', loadInsights);
+  </script>
+</body>
+</html>

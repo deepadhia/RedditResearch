@@ -1,0 +1,196 @@
+[
+  {
+    "cluster_id": "CLUSTER_1_LEAD_DISPATCH",
+    "title": "Lead Intake, Qualification & Instant SMS/CRM Dispatch",
+    "post_count": 136,
+    "description": "High-urgency SMBs (HVAC, plumbing, roofing, dental, law) losing leads due to multi-hour response latency.",
+    "typical_buyer": "Local SMB Owners, Home Service Contractors, Dental/Medical Clinics, Niche B2B Agencies",
+    "top_channels": {
+      "Community Technical Diagnosis": 81,
+      "Founder Community Peer Referral": 44,
+      "Direct Inbound Hiring Post": 9
+    },
+    "sample_posts": [
+      {
+        "id": "1wsgm36",
+        "sub": "SaaS",
+        "title": "I run most of our SaaS sales from one Claude chat with MCP. Cool, but still a lot of manual checking. How do you handle sales?"
+      },
+      {
+        "id": "1wrldfl",
+        "sub": "SaaS",
+        "title": "We built a SaaS product, but we have basically no users. What would you do next?"
+      },
+      {
+        "id": "1wrkp6i",
+        "sub": "SaaS",
+        "title": "1 year into my first business"
+      },
+      {
+        "id": "1wrhjek",
+        "sub": "SaaS",
+        "title": "Overbuilding can ruin your SAAS. Keep It Simple Stupid"
+      },
+      {
+        "id": "1wr3fcd",
+        "sub": "SaaS",
+        "title": "Looking for a Technical Co-Founder \u2013 B2B SaaS for the Trades / Home Services Market (Germany)"
+      }
+    ]
+  },
+  {
+    "cluster_id": "CLUSTER_2_SPREADSHEET_PORTAL",
+    "title": "Spreadsheet-to-Portal & Operational Workflow Replacement",
+    "post_count": 68,
+    "description": "Replacing chaotic, error-prone Google Sheets / Excel files with custom internal web dashboards and relational databases.",
+    "typical_buyer": "Distribution Warehouses, Logistics Firms, Construction Subcontractors, Boutique E-Commerce Brands",
+    "top_channels": {
+      "Community Technical Diagnosis": 45,
+      "Founder Community Peer Referral": 16,
+      "Consultative Diagnostic (Reddit / Cold Outreach)": 5
+    },
+    "sample_posts": [
+      {
+        "id": "1wrrjmk",
+        "sub": "SaaS",
+        "title": "I made a program that let's you ask queries to your Excel sheets in natural language"
+      },
+      {
+        "id": "1wrm6rx",
+        "sub": "SaaS",
+        "title": "I built one app to replace the five a local roofing company was paying for. It's free while I find out what's wrong with it."
+      },
+      {
+        "id": "1wpz1y7",
+        "sub": "SaaS",
+        "title": "New to sales, wondering if I am heading in the right direction"
+      },
+      {
+        "id": "1wkdt23",
+        "sub": "SaaS",
+        "title": "I started building a B2B lead generation & sales outreach service. The biggest lesson so far? A spreadsheet can beat a fancy dashboard."
+      },
+      {
+        "id": "1wizwoa",
+        "sub": "SaaS",
+        "title": "5 boring micro\u2011SaaS ideas to build this weekend + how to validate and launch"
+      }
+    ]
+  },
+  {
+    "cluster_id": "CLUSTER_3_PRIVATE_AI_SYSTEM",
+    "title": "Private / On-Premise Document & Executive Orchestration",
+    "post_count": 9,
+    "description": "Local-first RAG and document intelligence on dedicated hardware (e.g. Mac mini / Ollama) without cloud data leakage.",
+    "typical_buyer": "Law Firms, Wealth Advisors, Family Offices, Boutique Accounting Practices, Medical Executives",
+    "top_channels": {
+      "Community Technical Diagnosis": 5,
+      "Founder Community Peer Referral": 3,
+      "Direct Inbound Hiring Post": 1
+    },
+    "sample_posts": [
+      {
+        "id": "1wkukjy",
+        "sub": "forhire",
+        "title": "[Hiring] Tech Consultant / Full-Stack Developer for Confidential Startup MVP | Remote | Paid"
+      },
+      {
+        "id": "1wx6kxk",
+        "sub": "micro_saas",
+        "title": "10 shops are paying \u20b98,000/month for an AI manager. Here's what Marcus does for them every single day"
+      },
+      {
+        "id": "1wx6k0w",
+        "sub": "micro_saas",
+        "title": "10 shops are paying \u20b98,000/month for an AI manager. Here's what Marcus does for them every single day"
+      },
+      {
+        "id": "1wqt4d3",
+        "sub": "micro_saas",
+        "title": "Never guess packaged food ingredients again. I built an app to verify Halal, Kosher, Vegan, Vegetarian & Allergens for your entire family in a single scan! [10 free Scans for 1st 100 Redditors]"
+      },
+      {
+        "id": "1wqw44h",
+        "sub": "n8n",
+        "title": "[Hiring] Part-time \"household CTO\" for an n8n + Notion + local LLM setup (LA / remote, $1-2k paid first phase)"
+      }
+    ]
+  },
+  {
+    "cluster_id": "CLUSTER_4_API_RESILIENCE_DEFECT",
+    "title": "API & Payment Webhook Resilience Overhaul",
+    "post_count": 58,
+    "description": "Fixing dropped Stripe webhooks, Redis queue failures, database connection exhaustion, rate-limit bans, and third-party API sync bugs.",
+    "typical_buyer": "Post-Revenue B2B SaaS Startups, High-Volume E-Commerce Brands, Digital Agencies",
+    "top_channels": {
+      "Community Technical Diagnosis": 42,
+      "Founder Community Peer Referral": 14,
+      "Direct Inbound Hiring Post": 2
+    },
+    "sample_posts": [
+      {
+        "id": "1wsh5db",
+        "sub": "SaaS",
+        "title": "Letting people self-host means supporting every deployment you cannot see"
+      },
+      {
+        "id": "1wrfyom",
+        "sub": "SaaS",
+        "title": "What I learned building credits and usage limits for SaaS products"
+      },
+      {
+        "id": "1wr0djo",
+        "sub": "SaaS",
+        "title": "1 in 4 AI-built SaaS apps I checked let users give themselves the paid plan"
+      },
+      {
+        "id": "1wpr6lm",
+        "sub": "SaaS",
+        "title": "Is anyone familiar with the scenario when everything seems to be fine, but something just stops working?"
+      },
+      {
+        "id": "1wmo66t",
+        "sub": "SaaS",
+        "title": "How I integrated Polar payments & webhooks in my Flask SaaS (and saved weeks of development)"
+      }
+    ]
+  },
+  {
+    "cluster_id": "CLUSTER_5_SCHEDULED_DATA_SYNC",
+    "title": "Scheduled Competitor Pricing & Data Extraction Pipeline",
+    "post_count": 62,
+    "description": "Automated headless scraping or reverse-engineered API sync into Google Sheets / PostgreSQL for market intelligence.",
+    "typical_buyer": "SEO / Marketing Agencies, E-Commerce Brand Aggregators, Commercial Real Estate Brokers",
+    "top_channels": {
+      "Community Technical Diagnosis": 44,
+      "Founder Community Peer Referral": 18
+    },
+    "sample_posts": [
+      {
+        "id": "1wsea44",
+        "sub": "SaaS",
+        "title": "ai made my landing pages faster and worse"
+      },
+      {
+        "id": "1wp70wt",
+        "sub": "SaaS",
+        "title": "Best Social Media Scraping API's?"
+      },
+      {
+        "id": "1wmqe2h",
+        "sub": "SaaS",
+        "title": "Best social media scraping API?"
+      },
+      {
+        "id": "1wls9ow",
+        "sub": "SaaS",
+        "title": "built a simple internal alert system that pings us the hour a competitor updates their site"
+      },
+      {
+        "id": "1wl1s65",
+        "sub": "SaaS",
+        "title": "Critique pricing for my X / Twitter Bookmark Manager"
+      }
+    ]
+  }
+]

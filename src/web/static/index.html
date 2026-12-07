@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Opportunity Radar — Reddit Intelligence V2</title>
+  <meta name="description" content="Competition-aware Reddit opportunity intelligence radar for high-ROI freelance and contract discovery." />
+  <link rel="stylesheet" href="/static/style.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎯</text></svg>" />
+</head>
+<body>
+
+  <!-- Navigation Header -->
+  <header>
+    <div class="header-container">
+      <div class="logo-group">
+        <div class="radar-icon">🎯</div>
+        <div class="brand-text">
+          <h1>
+            Opportunity Radar
+            <span class="version-pill">V2.0 COMPETITION INTEL</span>
+          </h1>
+          <p>Local Opportunity Discovery & Real-World Conversion Tracker</p>
+        </div>
+      </div>
+      <div class="header-actions" style="display: flex; gap: 12px; align-items: center;">
+        <div class="nav-tabs" style="display: flex; gap: 8px;">
+          <a href="/" class="nav-tab-btn active" style="padding: 6px 14px; border-radius: var(--radius-md); font-size: 0.85rem; font-weight: 600; text-decoration: none; display: inline-flex; align-items: center; gap: 6px; border: 1px solid var(--accent-indigo); background: rgba(99, 102, 241, 0.15); color: #818cf8;">
+            <span>🎯</span> Opportunity Radar
+          </a>
+          <a href="/buyer-validation" class="nav-tab-btn" style="padding: 6px 14px; border-radius: var(--radius-md); font-size: 0.85rem; font-weight: 600; text-decoration: none; display: inline-flex; align-items: center; gap: 6px; border: 1px solid var(--border-subtle); background: var(--bg-card); color: var(--text-muted);">
+            <span>⚡</span> Lead Dispatch Lab <span style="font-size: 0.7em; background: #34d399; color: #070a12; font-weight: 800; padding: 1px 6px; border-radius: 999px;">NEW</span>
+          </a>
+          <a href="/career-intel" class="nav-tab-btn" style="padding: 6px 14px; border-radius: var(--radius-md); font-size: 0.85rem; font-weight: 600; text-decoration: none; display: inline-flex; align-items: center; gap: 6px; border: 1px solid var(--border-subtle); background: var(--bg-card); color: var(--text-muted);">
+            <span>🧠</span> Career & Side Hustles
+          </a>
+          <a href="/problem-insights" class="nav-tab-btn" style="padding: 6px 14px; border-radius: var(--radius-md); font-size: 0.85rem; font-weight: 600; text-decoration: none; display: inline-flex; align-items: center; gap: 6px; border: 1px solid var(--border-subtle); background: var(--bg-card); color: var(--text-muted);">Problem Evidence</a>
+        </div>
+        <div class="stat-pill">
+          <span class="pulse-dot"></span>
+          <span>SQLite Database Active</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Container -->
+  <main class="main-wrapper">
+
+    <!-- KPI Metric Cards (Clickable Quick Filters) -->
+    <section class="kpi-grid" aria-label="Key Performance Indicators">
+      <div class="kpi-card dm-now" data-filter-action="DM_NOW" title="Click to filter by DM_NOW">
+        <div class="kpi-title">
+          <span>Actionable Now</span>
+          <span>⚡</span>
+        </div>
+        <div class="kpi-value" id="kpi-dm-now">—</div>
+        <div class="kpi-desc">Verified DM_NOW Candidates</div>
+      </div>
+
+      <div class="kpi-card p1" data-filter-tier="P1" title="Click to filter by Tier P1">
+        <div class="kpi-title">
+          <span>P1 • Attack Now</span>
+          <span style="color: var(--p1-color)">●</span>
+        </div>
+        <div class="kpi-value" id="kpi-p1">—</div>
+        <div class="kpi-desc">Low Apparent Competition</div>
+      </div>
+
+      <div class="kpi-card p2" data-filter-tier="P2" title="Click to filter by Tier P2">
+        <div class="kpi-title">
+          <span>P2 • Attack Fast</span>
+          <span style="color: var(--p2-color)">●</span>
+        </div>
+        <div class="kpi-value" id="kpi-p2">—</div>
+        <div class="kpi-desc">Fresh / Unknown Competition</div>
+      </div>
+
+      <div class="kpi-card p3" data-filter-tier="P3" title="Click to filter by Tier P3">
+        <div class="kpi-title">
+          <span>P3 • Selective</span>
+          <span style="color: var(--p3-color)">●</span>
+        </div>
+        <div class="kpi-value" id="kpi-p3">—</div>
+        <div class="kpi-desc">Technical Differentiation</div>
+      </div>
+
+      <div class="kpi-card low-comp" data-filter-comp="LOW_APPARENT" title="Click to filter by Low Apparent Competition">
+        <div class="kpi-title">
+          <span>Low Competition</span>
+          <span style="color: var(--accent-emerald)">🛡️</span>
+        </div>
+        <div class="kpi-value" id="kpi-low-comp">—</div>
+        <div class="kpi-desc">Observable Quiet Threads</div>
+      </div>
+
+      <div class="kpi-card career-intel" data-filter-track="CAREER_INTELLIGENCE" title="Click to browse curated Indian tech salaries, CTC benchmarks, and interview trends">
+        <div class="kpi-title">
+          <span>Career Intel</span>
+          <span style="color: #38bdf8">🧠</span>
+        </div>
+        <div class="kpi-value" id="kpi-career-intel">—</div>
+        <div class="kpi-desc">Curated Market Trends</div>
+      </div>
+
+      <div class="kpi-card total" onclick="applyKpiFilter('all', 'ALL')" title="Click to view all opportunities">
+        <div class="kpi-title">
+          <span>Total Corpus</span>
+          <span>📦</span>
+        </div>
+        <div class="kpi-value" id="kpi-total">—</div>
+        <div class="kpi-desc">Canonical Opportunities</div>
+      </div>
+    </section>
+
+    <!-- Controls Bar -->
+    <section class="controls-card" aria-label="Filters and Controls">
+      <!-- Search Input -->
+      <div class="search-row">
+        <div class="search-input-wrap">
+          <span class="search-icon">🔍</span>
+          <input 
+            type="text" 
+            id="search-input" 
+            class="search-input" 
+            placeholder="Search stack (e.g. Next.js, Stripe, Redis), problem summary, or client..."
+            autocomplete="off"
+          />
+        </div>
+
+        <select id="sub-select" class="select-custom" aria-label="Filter by Subreddit">
+          <option value="ALL">All Monitored Subreddits</option>
+        </select>
+
+        <select id="comp-select" class="select-custom" aria-label="Filter by Competition Level">
+          <option value="ALL">All Competition Levels</option>
+          <option value="LOW_APPARENT">Low Apparent Competition</option>
+          <option value="MEDIUM_APPARENT">Medium Apparent Competition</option>
+          <option value="HIGH_APPARENT">High Apparent Competition</option>
+          <option value="UNKNOWN">Unknown Competition</option>
+        </select>
+
+        <div class="view-toggle" aria-label="Toggle View Mode">
+          <button id="view-cards-btn" class="view-btn active" title="Grid View">🔲 Grid</button>
+          <button id="view-table-btn" class="view-btn" title="Dense Table View">📋 Table</button>
+        </div>
+      </div>
+
+      <!-- Filter Buttons Rows -->
+      <div class="filter-row">
+        <!-- Tier Pills -->
+        <div class="filter-group">
+          <span class="filter-label">Priority:</span>
+          <button class="filter-btn active" data-tier="ALL">All</button>
+          <button class="filter-btn tier-p1" data-tier="P1">P1 Attack Now</button>
+          <button class="filter-btn tier-p2" data-tier="P2">P2 Attack Fast</button>
+          <button class="filter-btn tier-p3" data-tier="P3">P3 Selective</button>
+          <button class="filter-btn tier-p4" data-tier="P4">P4 Deprioritized</button>
+        </div>
+
+        <!-- Action Pills -->
+        <div class="filter-group">
+          <span class="filter-label">Action:</span>
+          <button class="filter-btn active" data-action="ALL">All</button>
+          <button class="filter-btn action-dm" data-action="DM_NOW">⚡ DM NOW</button>
+          <button class="filter-btn" data-action="RESEARCH_FIRST">Research First</button>
+          <button class="filter-btn" data-action="OBSERVE">Observe</button>
+          <button class="filter-btn" data-action="IGNORE">Ignore</button>
+        </div>
+
+        <!-- Track Pills -->
+        <div class="filter-group">
+          <span class="filter-label">Track:</span>
+          <button class="filter-btn active" data-track="ALL">All</button>
+          <button class="filter-btn" data-track="SIDE_GIG">⚡ Track A: Side-Gig MVP</button>
+          <button class="filter-btn" data-track="CAREER_CONTRACT">💼 Track B: Remote Contract</button>
+          <button class="filter-btn" data-track="BUYER_PAIN">💡 Buyer Pain</button>
+          <button class="filter-btn" data-track="CAREER_INTELLIGENCE" id="pill-career-intel" title="Browse Indian tech salaries, CTC benchmarks, interview experiences, and hiring trends">
+            🧠 Career Intelligence <span id="badge-career-intel" style="opacity: 0.8; font-size: 0.85em;"></span>
+          </button>
+        </div>
+
+        <!-- Reset Button -->
+        <button id="btn-reset-all" class="btn-reset-filters" title="Reset all search and filter conditions">
+          ↺ Reset Filters
+        </button>
+      </div>
+    </section>
+
+    <!-- Opportunities Container -->
+    <section id="opp-grid" class="opp-grid" aria-label="Opportunities Grid"></section>
+
+    <!-- Dense Table View Container -->
+    <section id="table-container" class="table-container" aria-label="Opportunities Table">
+      <table class="dense-table">
+        <thead>
+          <tr>
+            <th>Tier</th>
+            <th>Action</th>
+            <th>Subreddit</th>
+            <th>Title</th>
+            <th>Budget / Terms</th>
+            <th>Competition</th>
+            <th>Engagement</th>
+            <th>Stack Fit</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody id="table-body"></tbody>
+      </table>
+    </section>
+
+    <!-- Pagination Controls -->
+    <div class="pagination-row">
+      <div id="page-info" class="page-info">Loading...</div>
+      <div class="page-controls">
+        <button id="btn-prev-page" class="page-btn">← Previous</button>
+        <button id="btn-next-page" class="page-btn">Next →</button>
+      </div>
+    </div>
+
+  </main>
+
+  <!-- Slide-Over Drawer Detail View -->
+  <div id="modal-overlay" class="modal-overlay"></div>
+  <aside id="drawer" class="drawer" aria-label="Opportunity Details Drawer">
+    <div class="drawer-header">
+      <div style="font-size: 0.85rem; font-weight: 700; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.05em;">
+        OPPORTUNITY DOSSIER & STRATEGY
+      </div>
+      <button id="drawer-close" class="drawer-close" aria-label="Close drawer">✕</button>
+    </div>
+    <div id="drawer-body" class="drawer-body"></div>
+  </aside>
+
+  <!-- Application Logic -->
+  <script src="/static/app.js"></script>
+</body>
+</html>

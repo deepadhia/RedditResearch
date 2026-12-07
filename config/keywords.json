@@ -1,0 +1,29 @@
+{
+  "hiring": [
+    "hiring", "hire", "looking for developer", "looking for a developer", "developer needed",
+    "freelancer", "freelance", "contractor", "paid", "remote", "part-time", "full-time",
+    "developer required", "looking to hire", "seeking developer", "need a programmer", "need an engineer"
+  ],
+  "tech": [
+    "react", "react.js", "reactjs", "node", "node.js", "nodejs", "typescript", "javascript",
+    "python", "fastapi", "django", "flask", "playwright",
+    "postgres", "postgresql", "aws", "api", "rest api", "backend", "full stack", "fullstack",
+    "automation", "n8n", "zapier", "make.com", "integromat", "webhook", "integration", "ai", "llm",
+    "chatbot", "docker", "graphql", "redis", "dashboard", "internal tool"
+  ],
+  "business_pain": [
+    "manual", "manually", "spreadsheet", "excel", "google sheets", "copy paste", "data entry",
+    "invoice", "invoices", "reporting", "dashboard", "crm", "workflow", "automate", "automation",
+    "api", "integration", "scheduling", "follow-up", "repetitive", "internal tool", "database",
+    "document processing", "pdf extraction", "lead capture", "syncing data", "data sync",
+    "wasting time", "hours every week", "no code limit", "zapier is too expensive",
+    "inventory sync", "order tracking", "quickbooks sync", "invoice reconciliation", "lead drop",
+    "webhook timeout", "csv export", "csv import", "ticket triage", "duplicate orders", "shopify sync"
+  ],
+  "job_interview": [
+    "interview", "technical interview", "coding round", "machine coding", "system design",
+    "take home", "take-home", "assignment", "rejected", "offer", "salary", "ctc", "lpa",
+    "switching", "job search", "interview experience", "online assessment", "oa", "behavioral round",
+    "compensation", "negotiation"
+  ]
+}

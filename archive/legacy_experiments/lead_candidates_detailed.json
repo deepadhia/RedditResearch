@@ -1,0 +1,902 @@
+[
+  {
+    "id": "1wwgid0",
+    "sub": "n8n",
+    "author": "Swimming-Weary",
+    "title": "Replacing $349/mo Clay seat costs with an open-source n8n waterfall lead enrichment pipeline (Code + Architecture)",
+    "signal_type": "BUILDER_CASE_STUDY",
+    "body_preview": "Like a lot of folks running outbound or managing client pipelines, our monthly bill on Clay and third-party enrichment tools was getting out of hand just to do basic MX checks, domain scraping, and LLM first-line generation.    I ended up building a self-hosted architecture that runs on zero-cost infrastructure:    1. DNS & MX Check: Instead of burning verification credits on dead domains, we hit the native Google DNS JSON API directly:  \\`https://dns.google/resolve?name={{domain}}&type=MX\\`  A simple Status: 0 check eliminates dead or parked domains before running downstream scraping.    2. H",
+    "permalink": "/r/n8n/comments/1wwgid0/replacing_349mo_clay_seat_costs_with_an/"
+  },
+  {
+    "id": "1wvh8h1",
+    "sub": "n8n",
+    "author": "IluminityWebStudio",
+    "title": "[Help] Preventing duplicate leads when a CRM/API step fails",
+    "signal_type": "GENERAL_DISCUSSION",
+    "body_preview": "I\u2019m sketching a small-business quote-intake flow in n8n: webhook \u2192 validate/normalize fields \u2192 create the lead in a CRM \u2192 notify the owner.  The failure case I\u2019m trying to design well: the CRM request times out after it may have created the record, then n8n retries and creates a duplicate (or the notification fails and nobody notices).  For people who run these workflows in production, what pattern has worked for retries and visibility? Do you use an idempotency key, an error workflow, a separate queue/table for unresolved runs, or some combination? I\u2019m looking for a setup a small team can act",
+    "permalink": "/r/n8n/comments/1wvh8h1/help_preventing_duplicate_leads_when_a_crmapi/"
+  },
+  {
+    "id": "1wutll8",
+    "sub": "automation",
+    "author": "Any_Assistant_4969",
+    "title": "What are you using to stay on top of follow ups ? any AI assistant for follow-ups you can recommend, would be really appreciated \ud83d\ude4f",
+    "signal_type": "GENERAL_DISCUSSION",
+    "body_preview": "",
+    "permalink": "/r/automation/comments/1wutll8/what_are_you_using_to_stay_on_top_of_follow_ups/"
+  },
+  {
+    "id": "1wseo2u",
+    "sub": "SaaS",
+    "author": "Creepy-Opening1465",
+    "title": "We ran a 4-week AI visibility test for a category-leading appliance brand. The interesting part wasn't the brand. It was the sources AI was using.",
+    "signal_type": "GENERAL_DISCUSSION",
+    "body_preview": "This brand already had decades of awareness, thousands of reviews, and products people genuinely liked.  But when we checked category queries across AI engines, something stood out:  **The brand's own website appeared in <3% of the cited sources.**  Reddit alone appeared **3\u00d7 more often**.  A lot of the remaining citations came from:  * Review sites * Comparison blogs * YouTube * Forums  And this created a second problem.  One old forum discussion about after-sales service was repeatedly being used around durability questions.  So the brand had strong real-world reputation, but the **informati",
+    "permalink": "/r/SaaS/comments/1wseo2u/we_ran_a_4week_ai_visibility_test_for_a/"
+  },
+  {
+    "id": "1ws7aia",
+    "sub": "smallbusiness",
+    "author": "mohapatrashreeparna",
+    "title": "Why are some marketing campaigns getting attention but no leads ???",
+    "signal_type": "GENERAL_DISCUSSION",
+    "body_preview": "A business can get views, clicks , and engagements without getting many actual enquires. what are the common reasons this happens ??.",
+    "permalink": "/r/smallbusiness/comments/1ws7aia/why_are_some_marketing_campaigns_getting/"
+  },
+  {
+    "id": "1wrucqj",
+    "sub": "smallbusiness",
+    "author": "Klitolovac",
+    "title": "I build custom lead lists with actual owner emails",
+    "signal_type": "GENERAL_DISCUSSION",
+    "body_preview": "Anyone needing real leads?   I manually find US companies with owner/founder/CEO, direct email, phone, LinkedIn, plus revenue / employee estimate with source.   No info@, no 30% bounce lists.   DM me if you want a small test batch, can do 30-50 in 48h.",
+    "permalink": "/r/smallbusiness/comments/1wrucqj/i_build_custom_lead_lists_with_actual_owner_emails/"
+  },
+  {
+    "id": "1wrmmep",
+    "sub": "SaaS",
+    "author": "ani_0523",
+    "title": "Drop what you're building and who it's for. I'll find you leads.",
+    "signal_type": "GENERAL_DISCUSSION",
+    "body_preview": "I recently helped founders over the past couple of weeks, mostly in r/microsaas. You tell me your product and who it's for and I provide you the leads.  A few from this week, anonymised:  * **EU-hosted CRM:** a data protection officer looking for a tool that's \"genuinely EU hosted\", because their current US-based one no longer passes review. * **Portfolio macro tool:** an investor whose inflation-protected bond fund skipped a payout, asking \"is this normal? should I get out\". * **Charity admin tool:** a nonprofit bookkeeper setting up tracking for grants that have no reporting requirements, un",
+    "permalink": "/r/SaaS/comments/1wrmmep/drop_what_youre_building_and_who_its_for_ill_find/"
+  },
+  {
+    "id": "1wrm0kz",
+    "sub": "SaaS",
+    "author": "VillageStrong958",
+    "title": "I\u2019m a sports coach and got tired of managing bookings through WhatsApp, so I built my own system",
+    "signal_type": "BUSINESS_OWNER_PAIN",
+    "body_preview": "I coach professionally and one of the most frustrating parts of the job has nothing to do with coaching.   It\u2019s the admin.  Clients message asking for times.   You check your calendar.   You send payment details.   Someone wants to buy a package.   Someone else wants to reschedule.   Then you\u2019re trying to remember who has paid, how many sessions they have left, and when to follow up.   I\u2019ve been building a simple platform specifically for coaches to handle this in one place.  The idea is that a coach gets their own booking page where clients can:   \\- see available times   \\- book private or g",
+    "permalink": "/r/SaaS/comments/1wrm0kz/im_a_sports_coach_and_got_tired_of_managing/"
+  },
+  {
+    "id": "1wrenkm",
+    "sub": "smallbusiness",
+    "author": "Itsu1994",
+    "title": "Booking/payment help",
+    "signal_type": "GENERAL_DISCUSSION",
+    "body_preview": "Hi there. I am a newly qualified massage therapist. A student from my course has secured a brilliant unit which is currently being decorated. It should be ready in a couple of weeks. They will be in charge of rent/bills and the space is theirs.  They have been so kind to invite me to use the space and everything within it, they will not take a cut of anything I earn, they have only asked me to help towards rent. I will pay a month in advance for the days I have agreed to use the unit. That is all straightforward.  We have agreed to trade as two separate businesses however, the establishment wi",
+    "permalink": "/r/smallbusiness/comments/1wrenkm/bookingpayment_help/"
+  },
+  {
+    "id": "1wrbyx4",
+    "sub": "n8n",
+    "author": "FlakyBeyond5850",
+    "title": "Built a lead-generation and company-intelligence workflow with Tavily, ScrapeGraphAI, OpenRouter, and Google Sheets",
+    "signal_type": "BUILDER_CASE_STUDY",
+    "body_preview": "I built a complete n8n workflow for researching and qualifying marketing agencies in Bengaluru.  Workflow stages:  * n8n Form Trigger * Research request normalization * Input validation * Tavily search * Search-result validation * Split Out * URL normalization * Directory filtering * Duplicate removal * HTTP website fetching * HTML text extraction * Website text cleaning * ScrapeGraphAI fallback * Merge branches * OpenRouter Chat Model * Basic LLM Chain * Structured Output Parser * Deterministic lead scoring * Final validation * Google Sheets CRM storage * Markdown report generation * Separate",
+    "permalink": "/r/n8n/comments/1wrbyx4/built_a_leadgeneration_and_companyintelligence/"
+  },
+  {
+    "id": "1wqlwma",
+    "sub": "n8n",
+    "author": "vxdant23",
+    "title": "I'm very confused \u2014 stuck on 2 things (webhook verify token + AI lying about bookings). Need help \ud83d\ude4f",
+    "signal_type": "GENERAL_DISCUSSION",
+    "body_preview": "Hey everyone,  I'm building my first real n8n workflow (WhatsApp AI agent for a dental clinic \u2014 WhatsApp Trigger \u2192 IF node \u2192 AI Agent with Gemini + Sheets tools \u2192 Send Message). It's mostly working but I'm stuck on two things and honestly pretty confused at this point.  **Issue 1: Webhook verify token confusion**  Everyone keeps saying \"paste the Production URL into Meta's webhook callback URL, and make sure the verify token matches on both sides.\" Okay, I did that \u2014 copied the Production URL from my n8n **WhatsApp Trigger node** and pasted it into Meta's Callback URL field.  But here's my con",
+    "permalink": "/r/n8n/comments/1wqlwma/im_very_confused_stuck_on_2_things_webhook_verify/"
+  },
+  {
+    "id": "1wqjitm",
+    "sub": "SaaS",
+    "author": "icengine101",
+    "title": "Am I the only one seeing conversion cycles of over 12 months in enterprise SaaS? I have to keep leads on simmer before they actually convert.",
+    "signal_type": "GENERAL_DISCUSSION",
+    "body_preview": "Is it because of the nature of business? Or, is that generally true for enterprise SaaS? Are there more approachable markets out there with smaller conversion cycles?",
+    "permalink": "/r/SaaS/comments/1wqjitm/am_i_the_only_one_seeing_conversion_cycles_of/"
+  },
+  {
+    "id": "1wqfza7",
+    "sub": "n8n",
+    "author": "pitchdeck-john",
+    "title": "built a template that replies to form leads in under a minute, sharing the structure",
+    "signal_type": "GENERAL_DISCUSSION",
+    "body_preview": "been putting together an n8n flow for small businesses that lose leads because they don't see contact form messages until the next day. sharing the layout in case it's useful, and I'd like feedback sharing the layout in case it's useful, and I'd like feedback before I rely on it.  webhook from the form, then a Set node holding the business info (services, hours, starting prices, booking link). A code node normalizes the form fields, since every form tool names them differently (tally sends a fields array, typeform nests things, etc). Then an HTTP request to Claude with a system prompt that say",
+    "permalink": "/r/n8n/comments/1wqfza7/built_a_template_that_replies_to_form_leads_in/"
+  },
+  {
+    "id": "1wqbqbt",
+    "sub": "SaaS",
+    "author": "No_Worldliness9296",
+    "title": "I built a free leaderboard for indie SaaS where the MRR is actually verified",
+    "signal_type": "BUILDER_CASE_STUDY",
+    "body_preview": "Hey all,  I'm an indie dev like most of you, and I just launched The SaaS Harbor. It's brand new, so I need people to try it, break it and tell me what sucks.  The idea: indie founders get a public page for their SaaS, and products rank on a leaderboard by MRR. You connect a read-only key from Stripe, Paddle, Polar or Dodo Payments, and the numbers come straight from there. No made-up figures, and you choose what's shown publicly.  Why? Getting noticed as a small SaaS is hard, and \"trust me bro, $5k MRR\" doesn't mean much. Verified numbers do.  It's completely free to use.  Got a SaaS, even pr",
+    "permalink": "/r/SaaS/comments/1wqbqbt/i_built_a_free_leaderboard_for_indie_saas_where/"
+  },
+  {
+    "id": "1wpvlhq",
+    "sub": "SaaS",
+    "author": "Unusual_Nobody_106",
+    "title": "What checks do you run before sending cold emails or ingesting leads into your CRM?",
+    "signal_type": "BUSINESS_OWNER_PAIN",
+    "body_preview": "Hey SaaS founders,  While building out a cold outreach and CRM pipeline, bounce rates and generic inbox pollution (support@, sales@, disposable domains) were consistently hurting sender reputation.  I ended up building a dedicated verification microservice with batch support (up to 100 emails per call) and server-side filters to isolate decision-maker inboxes (business\\_only, no\\_role\\_only, deliverable\\_only).  I have made it public on RapidAPI with a free tier (100 checks/month) for anyone looking to scrub their lists or form inputs  Curious to know: what email checks do you consider non-neg",
+    "permalink": "/r/SaaS/comments/1wpvlhq/what_checks_do_you_run_before_sending_cold_emails/"
+  },
+  {
+    "id": "1wprk32",
+    "sub": "n8n",
+    "author": "Familiar_Hope_7271",
+    "title": "Built an HVAC lead automation in n8n. What would you fix before deploying it for a real client?",
+    "signal_type": "GENERAL_DISCUSSION",
+    "body_preview": "I've been building an HVAC lead response system in n8n and recently finished V3. I'd appreciate a technical review before deploying it for my first client.  **What it currently does:**  * Receives and validates leads through a webhook * Checks for duplicate submissions * Uses AI to classify leads as hot, warm or cold * Detects potential safety hazards and routes uncertain cases for human review * Sends customer responses and urgent internal notifications * Logs leads in Google Sheets * Includes error-handling branches for AI, Gmail and Sheets failures * Uses configurable business details and t",
+    "permalink": "/r/n8n/comments/1wprk32/built_an_hvac_lead_automation_in_n8n_what_would/"
+  },
+  {
+    "id": "1wpqmmm",
+    "sub": "n8n",
+    "author": "Minute_Guest8883",
+    "title": "I built an AI-powered real estate lead qualification workflow. Looking for feedback",
+    "signal_type": "BUILDER_CASE_STUDY",
+    "body_preview": "I've been building an AI-powered lead qualification system for real estate using n8n, and I wanted to share an early demo and get some honest feedback.  The workflow currently does this:  Lead comes in \u2192 Webhook \u2192 Lead validation \u2192 Lead scoring \u2192 HOT/WARM/COLD classification \u2192 Google Sheets \u2192 Telegram alert.  For example, if a lead comes in with:  \u2022 Budget: \u20b91 Cr   \u2022 Location: Gurgaon   \u2022 Property: 3 BHK   \u2022 Timeline: 0\u201330 days  The workflow can identify it as a HOT lead and send the sales team an instant Telegram alert with the score, priority, and recommended action.  The problem I'm trying ",
+    "permalink": "/r/n8n/comments/1wpqmmm/i_built_an_aipowered_real_estate_lead/"
+  },
+  {
+    "id": "1woyfra",
+    "sub": "n8n",
+    "author": "smitdobariya",
+    "title": "Self-hosting n8n for Voice Agent Workflows (Vapi/Retell/Twilio) \u2014 Sizing & Concurrency Benchmarks?",
+    "signal_type": "GENERAL_DISCUSSION",
+    "body_preview": "**Body:** Hey everyone,  We are planning to self-host n8n for our voice agent workflows and telephony integration (handling real-time webhooks, tool/function calls during calls, and post-call logging/summaries).  On n8n cloud, concurrency is strictly tier-based, but we are trying to benchmark self-hosted capacity before sizing our infrastructure.  For those running n8n in production at scale:  1. What server specs (vCPU/RAM) are you running, and are you using single instance or Queue Mode (Redis + Postgres)? 2. How many concurrent webhook requests / executions can your instance handle under su",
+    "permalink": "/r/n8n/comments/1woyfra/selfhosting_n8n_for_voice_agent_workflows/"
+  },
+  {
+    "id": "1wouys6",
+    "sub": "SaaS",
+    "author": "Recent-Pear-6341",
+    "title": "Built my own local lead scraper and desktop CRM (Bitz Tracker) because existing tools were too bloated",
+    "signal_type": "GENERAL_DISCUSSION",
+    "body_preview": "Hey everyone,  Like a lot of devs doing client work, I got tired of switching between Google Maps, random scrapers, messy Excel sheets, and manual messaging just to pitch local businesses.  I wanted something lightweight that lived entirely on my desktop, opened fast, and handled the whole workflow from finding a lead to sending a quick pitch. So I spent some time building a local desktop tool from scratch called Bitz Tracker.  **What it actually does:**  * Scrapes Google Maps by location and business type (e.g., pulling local restaurants or hotels). * Flags leads missing a website automatical",
+    "permalink": "/r/SaaS/comments/1wouys6/built_my_own_local_lead_scraper_and_desktop_crm/"
+  },
+  {
+    "id": "1wostmc",
+    "sub": "SaaS",
+    "author": "AccountantShinobu",
+    "title": "How do I actually start lead generation on LinkedIn to sell services as a solo?",
+    "signal_type": "GENERAL_DISCUSSION",
+    "body_preview": "I want to start generating leads on LinkedIn for accounting services but I genuinely do not know where to begin and I would love advice from people who have actually done this rather than just read about it.  Here is where I am stuck. I know the theory  build your profile post content connect with potential clients reach out with a pitch. But how does it actually work in practice especially as a solo person with no big brand behind them? Do I need to build a personal brand first and post consistently for months before anyone takes me seriously? Or can I start reaching out cold right now with a",
+    "permalink": "/r/SaaS/comments/1wostmc/how_do_i_actually_start_lead_generation_on/"
+  },
+  {
+    "id": "1worwhb",
+    "sub": "sweatystartup",
+    "author": "ScoopyChatt",
+    "title": "We Built a Six-Figure Dog Poop Business in About 18 Months. AMA.",
+    "signal_type": "BUSINESS_OWNER_PAIN",
+    "body_preview": "I keep seeing more and more people talking about starting poop scooping businesses, so I figured I\u2019d throw our experience out there. We started Scoopy Doo in Chattanooga in March of 2025. My daughter was 13 at the time. I had owned businesses before, but never anything remotely related to dog poop. \ud83d\ude02  The idea was pretty simple. I wanted another service business that didn\u2019t require a huge investment to get started, didn\u2019t require years of training or some special license, and most importantly, had recurring revenue. Dog poop checked all those boxes.  We started from zero. No franchise. No cust",
+    "permalink": "/r/sweatystartup/comments/1worwhb/we_built_a_sixfigure_dog_poop_business_in_about/"
+  },
+  {
+    "id": "1wolnrm",
+    "sub": "n8n",
+    "author": "rizkynandapr_",
+    "title": "My AI intake agent logged a gas leak with no address and no phone number. Here's the n8n guard I put in front of it (free JSON)",
+    "signal_type": "GENERAL_DISCUSSION",
+    "body_preview": "I build AI intake agents for home service contractors: HVAC, plumbing, roofing. In testing, mine got a caller whose furnace was out and whose basement \"kind of smells like eggs.\" It told them to get out and call 911 from outside, which was right. Then it wrote this record:  ```json {   \"urgency\": \"emergency\",   \"emergency_type\": \"gas\",   \"callback_number\": null,   \"service_address\": { \"street\": null, \"city\": null, \"postal_code\": null },   \"outcome\": \"escalated\" } ```  So an on-call dispatcher gets paged for a gas leak and can't send anyone or call anyone back.  I fixed the prompt. But I didn't",
+    "permalink": "/r/n8n/comments/1wolnrm/my_ai_intake_agent_logged_a_gas_leak_with_no/"
+  },
+  {
+    "id": "1wofeik",
+    "sub": "SaaS",
+    "author": "Gullible_Fish_5835",
+    "title": "ver four months, and \"qualified\" is undefinied in both that number and your 10-inquiries guarantee. So who decides an inquiry is qualified, you or the client? Because if it's you, the guarantee just means you keep calling whatever lands in the inbox a qualified lead.",
+    "signal_type": "BUSINESS_OWNER_PAIN",
+    "body_preview": "",
+    "permalink": "/r/SaaS/comments/1wofeik/ver_four_months_and_qualified_is_undefinied_in/"
+  },
+  {
+    "id": "1woeg03",
+    "sub": "sweatystartup",
+    "author": "strivingforobi",
+    "title": "Business owners: How do you manage bookings, inventory, and daily operations in one place?",
+    "signal_type": "GENERAL_DISCUSSION",
+    "body_preview": "I run a bike and e-bike rental business that I started three years ago. When we were small, managing everything with spreadsheets, messages, and a basic calendar worked well enough.      Since the business has grown, it has become much harder to keep everything organized. We now have bookings coming in online, over the phone, and through walk-ins. At the same time, we need to track which bikes are available, out with customers, overdue, damaged, or waiting for maintenance.      It feels like information is spread across too many places, and I\u2019m spending more and more time checking spreadsheets",
+    "permalink": "/r/sweatystartup/comments/1woeg03/business_owners_how_do_you_manage_bookings/"
+  },
+  {
+    "id": "1woaez2",
+    "sub": "SaaS",
+    "author": "talkee007",
+    "title": "We\u2019ve been auditing 'Missed Call' data for SMBs recently, and the results are eye-opening. Most businesses are losing 15-20% of their top-line revenue simply because they can't pick up the phone 24/7. We\u2019re working on Talkee.io to solve this using AI agents that handle bookings and inquiries in 50+",
+    "signal_type": "GENERAL_DISCUSSION",
+    "body_preview": "",
+    "permalink": "/r/SaaS/comments/1woaez2/weve_been_auditing_missed_call_data_for_smbs/"
+  },
+  {
+    "id": "1wo113f",
+    "sub": "SaaS",
+    "author": "SuggestionOne2937",
+    "title": "Built a wedding vendor marketplace where booking and payment actually happen on the platform",
+    "signal_type": "BUILDER_CASE_STUDY",
+    "body_preview": "Been building this for a while and finally shipped the version I actually wanted to make, so figured I'd share it here.  It's called WedLift, it's a marketplace for wedding vendors, photographers, florists, venues, all that. The thing that bugged me about existing options is they're basically just portfolios with a contact button. You still end up doing everything else over email or Instagram, and there's no actual commitment until money changes hands somewhere outside the platform.  So I built booking and payment directly into it. Couples can follow vendors, chat once they're connected, then ",
+    "permalink": "/r/SaaS/comments/1wo113f/built_a_wedding_vendor_marketplace_where_booking/"
+  },
+  {
+    "id": "1wnyekx",
+    "sub": "n8n",
+    "author": "Familiar_Hope_7271",
+    "title": "Built an AI-powered HVAC lead response system in n8n \u2014 looking for feedback",
+    "signal_type": "BUILDER_CASE_STUDY",
+    "body_preview": "Been learning n8n + AI automation for a while, so I decided to build something a bit more realistic instead of another basic tutorial workflow.  I built an **AI-powered HVAC lead response system** that takes a lead from a webhook and:  * Accepts webhook data from different form structures * Normalizes the incoming payload into a consistent schema * Validates required fields * Detects duplicate submissions * Uses an LLM to identify the HVAC service, lead temperature, and urgency * Generates a concise lead summary * Sends an immediate customer response * Notifies the owner about high-priority le",
+    "permalink": "/r/n8n/comments/1wnyekx/built_an_aipowered_hvac_lead_response_system_in/"
+  },
+  {
+    "id": "1wn6kza",
+    "sub": "SaaS",
+    "author": "TristamBot",
+    "title": "Founders: last time an automation ran fine and did nothing (Stripe to email, lead to CRM), who noticed first, you or a customer?",
+    "signal_type": "GENERAL_DISCUSSION",
+    "body_preview": "Someone told me last week his invoice run had been going green every hour and sending nothing, until a customer asked where the bill was.  If you run your own automations, the ones that send invoices, route leads or onboard customers: last time one ran fine and did nothing, who noticed first, you or a customer?",
+    "permalink": "/r/SaaS/comments/1wn6kza/founders_last_time_an_automation_ran_fine_and_did/"
+  },
+  {
+    "id": "1wn67v0",
+    "sub": "n8n",
+    "author": "Familiar_Hope_7271",
+    "title": "Need advice on making an n8n HVAC lead-response workflow reusable",
+    "signal_type": "GENERAL_DISCUSSION",
+    "body_preview": "I'm building an AI-powered lead response system for HVAC in n8n. The current workflow receives leads through a webhook, validates/deduplicates them, uses AI to identify the service/urgency/lead temperature, sends a customer response, notifies the owner, and logs the lead.  I'm now stuck on how to handle different clients having different website forms/data structures.  For example, one client's form might provide name/email/phone/message, while another might have service type, ZIP code, etc. Some may not provide certain fields at all. My current workflow has a required-field validation branch,",
+    "permalink": "/r/n8n/comments/1wn67v0/need_advice_on_making_an_n8n_hvac_leadresponse/"
+  },
+  {
+    "id": "1wmjvae",
+    "sub": "SaaS",
+    "author": "abdul_pk",
+    "title": "Business owners: what happens to a lead when nobody can answer immediately?",
+    "signal_type": "BUSINESS_OWNER_PAIN",
+    "body_preview": "I'm building something in the lead-response space and I'm trying to understand the problem before I build too much.  Imagine this:  Someone calls your business while you're on another job.  Nobody answers.  Or someone fills out your website form at 9 PM.  Or someone asks for a quote and doesn't hear back until the next morning.  What happens after that?  Do you have something already handling it, or does someone on your team manually follow up?  I'm particularly interested in what happens with missed calls and after-hours inquiries.  I'm not looking to sell anything here. I want to understand ",
+    "permalink": "/r/SaaS/comments/1wmjvae/business_owners_what_happens_to_a_lead_when/"
+  },
+  {
+    "id": "1wm6wht",
+    "sub": "SaaS",
+    "author": "claritykey",
+    "title": "i built a chatbot that turns website conversations in to leads",
+    "signal_type": "BUILDER_CASE_STUDY",
+    "body_preview": "I gave myself a 500$ budget to build a small saas for local businesses.   the idea came after seeing services and websites use basic contact forms. Leaving the buisness with incompleted enquiry in a dashboard.   so i decided to create a chatbot for websites, that collects customers problems and turns them in  to leads. Then it sends those leads to the companies, showcased on a nice dashboard. It also sends them an email with a new lead message.   the flow works, but I\u2019m unsure about the business side.  for founders who sold saas to local service businesses, what conviced your first customer to",
+    "permalink": "/r/SaaS/comments/1wm6wht/i_built_a_chatbot_that_turns_website/"
+  },
+  {
+    "id": "1wl2q6x",
+    "sub": "SaaS",
+    "author": "CodeChoice608",
+    "title": "How do you guys find your leads",
+    "signal_type": "GENERAL_DISCUSSION",
+    "body_preview": "Like one thing is we research reddit to find problems and build solution around it and then try to put in work for marketing , and other approach is finding people who just want  service like upgrading reviews , making site , making personalised app and all how you guys find these people on reddit , also is reddit for that shit , if no what your approach like most effective ways",
+    "permalink": "/r/SaaS/comments/1wl2q6x/how_do_you_guys_find_your_leads/"
+  },
+  {
+    "id": "1wkpocd",
+    "sub": "SaaS",
+    "author": "establishment-pig",
+    "title": "I open sourced a form engine you can embed in your saas for complex hierarchical  data intake, the kind banks build internally and not being boomerware you have to pay for",
+    "signal_type": "BUILDER_CASE_STUDY",
+    "body_preview": "**Not selling anything, just want to share my open source tool that could help your saas**.   I spent years at a big bank and huge parts of the business ran through internal dynamic form engines. Account opening, loan applications, compliance intake. Forms where earlier answers decide what shows up next, and ops people change the flow without waiting on an engineering deploy. Nothing like that really exists outside enterprise vendors so I built a streamlined open source version called Forms-Engine.     If your product has any serious intake, onboarding questionnaires, applications, qualificati",
+    "permalink": "/r/SaaS/comments/1wkpocd/i_open_sourced_a_form_engine_you_can_embed_in/"
+  },
+  {
+    "id": "1wkmmjk",
+    "sub": "SaaS",
+    "author": "Interesting-Golf-617",
+    "title": "80M+ SMEs across India & the GCC.",
+    "signal_type": "GENERAL_DISCUSSION",
+    "body_preview": "Yet many still manage customer inquiries without a proper customer Inquiry management tool.  The result? Lost leads. Missed follow-ups. Lost customers.  They don't need complex software or endless workflows.  They need simple tools that just work.  The real question: Are we building solutions SMEs actually need?  **Know any tools that get it right?** ",
+    "permalink": "/r/SaaS/comments/1wkmmjk/80m_smes_across_india_the_gcc/"
+  },
+  {
+    "id": "1wkknid",
+    "sub": "SaaS",
+    "author": "_Gardenias",
+    "title": "I built Clickthrone dot com -  a site where your TikTok/YouTube/Instagram/X account competes ona live leaderboard -- whoever gets the most real clicks wins",
+    "signal_type": "BUILDER_CASE_STUDY",
+    "body_preview": "Hey -- I've been building this on my own and finally have something worth  sharing.    ClickThrone is a leaderboard for social accounts and websites. You submit  your TikTok, YouTube, Instagram, X, Twitch, Reddit, Threads account, or  your website, and it gets ranked purely by real clicks from real visitors  \\-- no algorithm, no pay-to-rank, no bots. Every category has its own  board, there's a \"Trending\" pill for whoever's getting clicked right now,  and a \"Wall of Fame\" that tracks the longest #1 streaks ever recorded per  category.    It's live -- takes 10 seconds to submit an  account, no ",
+    "permalink": "/r/SaaS/comments/1wkknid/i_built_clickthrone_dot_com_a_site_where_your/"
+  },
+  {
+    "id": "1wkdt23",
+    "sub": "SaaS",
+    "author": "ConstantDiscipline13",
+    "title": "I started building a B2B lead generation & sales outreach service. The biggest lesson so far? A spreadsheet can beat a fancy dashboard.",
+    "signal_type": "GENERAL_DISCUSSION",
+    "body_preview": "I recently started building a B2B lead generation & sales outreach service, and one thing surprised me.  I initially thought clients would want fancy dashboards, complex systems and tons of metrics.  Turns out, a **simple spreadsheet works.**  I give clients:  * The right companies & decision-makers * Research and market intelligence * Personalized outreach * Outreach & follow-up status  And then **I actually do the outreach for them**. They can essentially sit back and let the pipeline run.  Meetings and conversions take time, but the market intelligence itself becomes a valuable asset for th",
+    "permalink": "/r/SaaS/comments/1wkdt23/i_started_building_a_b2b_lead_generation_sales/"
+  },
+  {
+    "id": "1wkahd3",
+    "sub": "n8n",
+    "author": "Familiar_Hope_7271",
+    "title": "I made a hvac lead conversion system which stores data, measures temperature of lead, sends a hot priority email to owner, handles error data like missing/duplicates and also sends an email to the client for their request being recieved.",
+    "signal_type": "GENERAL_DISCUSSION",
+    "body_preview": "Hi guys, this is my very first n8n project that i made with the help of gpt. last time bot deleted my post for not having a github link so i hope like this is good enough, if there is some other efficient way then please suggest me that too. i was wondering if this is good or can be improved. please educate me. i wanted help with knowing that how to people keep their workflows running 24/7 and is there a f2p way of achieving that? also i know that asking for business related use is not allowed here so can someone suggest me subreddits for it please?",
+    "permalink": "/r/n8n/comments/1wkahd3/i_made_a_hvac_lead_conversion_system_which_stores/"
+  },
+  {
+    "id": "1wje972",
+    "sub": "n8n",
+    "author": "Familiar_Hope_7271",
+    "title": "I made a hvac lead conversion system which stores data, measures temperature of lead, sends a hot priority email to owner, handles error data like missing/duplicates and also sends an email to the client for their request being recieved.",
+    "signal_type": "GENERAL_DISCUSSION",
+    "body_preview": "Hi guys, this is my very first n8n project that i made with the help of gpt. i was wondering if this is good or can be improved. please educate me.",
+    "permalink": "/r/n8n/comments/1wje972/i_made_a_hvac_lead_conversion_system_which_stores/"
+  },
+  {
+    "id": "1wj3cj6",
+    "sub": "SaaS",
+    "author": "Informal_Sector947",
+    "title": "We wanted To Make Things we Wanted On Our Own.",
+    "signal_type": "BUSINESS_OWNER_PAIN",
+    "body_preview": "Yes I want to build a booking app. Lovable Chat Box Build me a booking app bla bla bla I am done. Well this would have taken my developer weeks with so many missed calls. At sometime I thought developers were to egocentric. Now the flip has switched and they are shivering like a chick that has been rained on. ",
+    "permalink": "/r/SaaS/comments/1wj3cj6/we_wanted_to_make_things_we_wanted_on_our_own/"
+  },
+  {
+    "id": "1wj18vj",
+    "sub": "SaaS",
+    "author": "WarLord192",
+    "title": "Where are you guys getting quality B2B SaaS leads?",
+    "signal_type": "GENERAL_DISCUSSION",
+    "body_preview": "Cold email and LinkedIn still work, but the quality can be pretty hit or miss.  I explored the best B2B SaaS marketplace like Software Finder, G2 & Capterra.  I\u2019m curious if anyone here has tried a similar software marketplace for B2B lead generation.  How was the lead & traffic quality compared to traditional paid channels?",
+    "permalink": "/r/SaaS/comments/1wj18vj/where_are_you_guys_getting_quality_b2b_saas_leads/"
+  },
+  {
+    "id": "1wix5ve",
+    "sub": "SaaS",
+    "author": "Warm-Reaction-456",
+    "title": "A client of ours now gets most of their leads from ChatGPT and Google Analytics says it's basically zero",
+    "signal_type": "BUILDER_CASE_STUDY",
+    "body_preview": "Ok I need to say something about AEO because the space is filling up with the same people (and same reddit posts) who were selling AI agency courses last year.  The standard proof you get shown is a screenshot of ChatGPT recommending the client. Run that same prompt ten times and you'll get different brands in a different order so that screenshot tells you nothing. It's the $300k/month thumbnail of this niche.  I run an agency (8 years now).... SaaS MVPs first, then GTM and AI automations and lately AEO is the main thing we sell.   Client has a subscription business. I'm keeping them anonymous",
+    "permalink": "/r/SaaS/comments/1wix5ve/a_client_of_ours_now_gets_most_of_their_leads/"
+  },
+  {
+    "id": "1wiv2t6",
+    "sub": "SaaS",
+    "author": "FlatLiterature9702",
+    "title": "A growth tactic to add $10K+ MRR: mining competitor engagement for leads",
+    "signal_type": "BUILDER_CASE_STUDY",
+    "body_preview": "Wanted to share something that's worked really well for us, in case it's useful to others here.  The core idea: your competitors are already attracting your next customers. Most companies just don't bother looking.  Every like and comment on a competitor's post is a signal. If someone in your ICP is consistently engaging with a competitor's content, they're probably:   \\- Researching the problem   \\- Comparing solutions   \\- Getting closer to a buying decision  That's all public information. Here's how we used it:   **List your top 3-5 competitors,** including founders and sales reps, not just",
+    "permalink": "/r/SaaS/comments/1wiv2t6/a_growth_tactic_to_add_10k_mrr_mining_competitor/"
+  },
+  {
+    "id": "1wimf4p",
+    "sub": "SaaS",
+    "author": "saberdevv",
+    "title": "Are SaaS leaderboards actually ranking products, or just ranking audiences?",
+    "signal_type": "GENERAL_DISCUSSION",
+    "body_preview": "This was the question that made me build Founder Battle.  Most product leaderboards eventually have the same problem:  A founder with a large audience can send hundreds of people to vote.  A smaller founder might have a genuinely better product but almost no distribution.  So instead of building another global upvote leaderboard, I\u2019m experimenting with head-to-head battles.  Two products enter. Independent people judge the matchup. One wins.  Audience count doesn\u2019t affect the result. Traffic doesn\u2019t affect it. Paid boosts can\u2019t change the winner.  I soft launched it a couple of days ago and 27",
+    "permalink": "/r/SaaS/comments/1wimf4p/are_saas_leaderboards_actually_ranking_products/"
+  },
+  {
+    "id": "1wi2s0n",
+    "sub": "sweatystartup",
+    "author": "Fun_Shame2727",
+    "title": "Trouble Following Up with leads/customers",
+    "signal_type": "GENERAL_DISCUSSION",
+    "body_preview": "I work in sales so I deal with this all the time. I send out so many emails and then they all get buried and then I end up forgetting to follow up with them if they don't reply. Does anyone else experience this in sales/small business? i've been designing something to help me make it easy to remember to follow up but was wondering if this is a common problem. ",
+    "permalink": "/r/sweatystartup/comments/1wi2s0n/trouble_following_up_with_leadscustomers/"
+  },
+  {
+    "id": "1whxj9m",
+    "sub": "automation",
+    "author": "Kevin_Rouage01",
+    "title": "Realized my free automation tool had zero way to follow up with people who didn't convert \u2014 obvious in hindsight",
+    "signal_type": "BUILDER_CASE_STUDY",
+    "body_preview": "Small lesson from the last few days building Rouage (n8n automation templates for SMB admin tasks \u2014 quote follow-up, lead qualification, invoice reminders).     I built a free tool on the side: an AI quote-follow-up email generator, no signup, meant as a soft way for people to see the value before buying the full template pack. Launched it, shared it around, got a handful of uses.     Then I actually checked the funnel and realized: the free tool had zero way to capture anyone who used it and didn't buy. No email field, nothing. Every single visitor who wasn't ready to purchase right then was ",
+    "permalink": "/r/automation/comments/1whxj9m/realized_my_free_automation_tool_had_zero_way_to/"
+  },
+  {
+    "id": "1whhv8n",
+    "sub": "SaaS",
+    "author": "RunnerZee",
+    "title": "I vibe coded an AI startup to real clients. Then it crashed. Now my team wants to quit",
+    "signal_type": "BUSINESS_OWNER_PAIN",
+    "body_preview": "A few months ago, I quit my job. I teamed up with two co-founders to build a startup.  My partners are incredible operators >>> elite at sales, content, and distribution. I took on the tech side.  I am not a real software engineer. I built our whole platform using AI prompts and vibe coding.  At first, we wasted months. We tried to build too many things at once. Everything broke. So we stopped and made it dead simple. We built a simple AI voice receptionist for restaurants.  It worked. People actually wanted it. We got real clients testing it live in their restaurants and bars.  Then last week",
+    "permalink": "/r/SaaS/comments/1whhv8n/i_vibe_coded_an_ai_startup_to_real_clients_then/"
+  },
+  {
+    "id": "1whcuhk",
+    "sub": "SaaS",
+    "author": "Jonathanopkays",
+    "title": "I\u2019m trying to get my first B2B SaaS customer. What should I focus on first?",
+    "signal_type": "BUSINESS_OWNER_PAIN",
+    "body_preview": "I\u2019m 20 and building my first B2B SaaS/service.  It helps apartment communities recover leads they may lose from missed calls, slow replies, and missed follow-ups.  I haven\u2019t gotten my first customer yet.  Right now I\u2019m working on:  * Finding good potential customers * Testing my offer * Learning how to get my first customer * Trying to stop overbuilding before I make sales  For founders who already got their first few B2B customers:  **What should I focus on first to get customer #1?**  Should I mainly do:  * Cold email? * LinkedIn DMs? * Cold calls? * Content? * Reddit/communities? * Partners",
+    "permalink": "/r/SaaS/comments/1whcuhk/im_trying_to_get_my_first_b2b_saas_customer_what/"
+  },
+  {
+    "id": "1whctgv",
+    "sub": "SaaS",
+    "author": "Jonathanopkays",
+    "title": "I\u2019m trying to get my first B2B SaaS customer. What should I focus on first?",
+    "signal_type": "BUSINESS_OWNER_PAIN",
+    "body_preview": "I\u2019m 20 and building my first B2B SaaS/service called HatchLeads.  The idea is to help apartment communities recover leads they may lose from missed calls, slow replies, and missed follow-ups.  I haven\u2019t gotten my first customer yet.  Right now I\u2019m working on:  * Finding good apartment leads * Testing my offer * Learning how to get my first customer * Trying to stop overbuilding before I make sales  For founders who already got their first few B2B customers:  **What should I focus on first to get customer #1?**  Should I mainly do:  * Cold email? * LinkedIn DMs? * Cold calls? * Content? * Reddi",
+    "permalink": "/r/SaaS/comments/1whctgv/im_trying_to_get_my_first_b2b_saas_customer_what/"
+  },
+  {
+    "id": "1wh3u0t",
+    "sub": "SaaS",
+    "author": "Ok-Mud7242",
+    "title": "Has anyone here used AI-powered B2B lead generation services?",
+    "signal_type": "GENERAL_DISCUSSION",
+    "body_preview": "I'm looking into services that can handle B2B lead generation and cold outreach, finding prospects, researching them, personalizing emails/LinkedIn messages, and ideally generating qualified meetings. There seem to be quite a few AI-powered and done-for-you services in this space, but it's hard to tell which ones actually deliver results. Has anyone here had real experience with these types of services?  Also, if you've found a similar service that actually works and you'd recommend, please share it.",
+    "permalink": "/r/SaaS/comments/1wh3u0t/has_anyone_here_used_aipowered_b2b_lead/"
+  },
+  {
+    "id": "1wgxh7e",
+    "sub": "n8n",
+    "author": "Sona_Va",
+    "title": "Built an n8n workflow that turns Reddit + Hacker News into a lead-gen filter using AI screening",
+    "signal_type": "BUILDER_CASE_STUDY",
+    "body_preview": "I do freelance n8n/automation work (CRM integrations, Slack workflows, backend automation) and wanted a way to find people who need automation without spending hours scrolling Reddit myself. So I built this.  What it does:  \u21b3 Every hour, pulls new posts via RSS from 11 subreddits (r/smallbusiness, r/forhire, r/Entrepreneur, r/ecommerce, r/shopify, r/agency, r/consulting, etc.) plus a Hacker News \"new stories\" search  \u21b3 Runs a cheap keyword pre-filter on titles first (manual, spreadsheet, follow-up, time-consuming...) so I'm not burning API calls on obviously irrelevant posts  \u21b3 Dedupes against",
+    "permalink": "/r/n8n/comments/1wgxh7e/built_an_n8n_workflow_that_turns_reddit_hacker/"
+  },
+  {
+    "id": "1wgs9fq",
+    "sub": "SaaS",
+    "author": "alex_crivando",
+    "title": "Why 24-hour launch leaderboards are failing bootstrapped SaaS (and what I learned running 7-day batches)",
+    "signal_type": "BUILDER_CASE_STUDY",
+    "body_preview": "Over the past year, I have watched hundreds of indie founders go through the exact same painful cycle:  1. Spend 3 to 6 months building an MVP.  2. Spend 2 weeks preparing a launch campaign.  3. Wake up at midnight UTC, message 50 friends, fight leaderboards for 24 hours against VC-backed teams with dedicated marketing budgets.  4. Get a nice one-day spike with an 85%+ bounce rate.  5. Watch traffic drop right back to near zero on Day 2.  The classic 24-hour leaderboard mechanic was built for PR agencies and venture startups chasing vanity badges, not for bootstrapped founders who need actual ",
+    "permalink": "/r/SaaS/comments/1wgs9fq/why_24hour_launch_leaderboards_are_failing/"
+  },
+  {
+    "id": "1wgrc4o",
+    "sub": "SaaS",
+    "author": "Appropriate_Edge8163",
+    "title": "How do you contact leads when LinkedIn and email aren't working?",
+    "signal_type": "GENERAL_DISCUSSION",
+    "body_preview": "Hey everyone,  I'm a solo founder and I'm trying to get my first few customers.  I've built **Sorget**, a marketing attribution tool that helps B2B companies track where their leads and customers come from; from the first website visit through the CRM.  Now I'm stuck on the outreach side.  I'm finding companies that look like a good fit and finding the right people (Head of Marketing, Growth, RevOps, founders, etc.), but I'm having trouble actually reaching them.  The problems I'm facing:  * LinkedIn only lets me send a limited number of connection requests. * Many good prospects are 2nd/3rd-d",
+    "permalink": "/r/SaaS/comments/1wgrc4o/how_do_you_contact_leads_when_linkedin_and_email/"
+  },
+  {
+    "id": "1wgchfg",
+    "sub": "SaaS",
+    "author": "mark_viraj",
+    "title": "I built a lead gen tool for micro-saas founders cause spreadsheets and random prospecting were driving me insane",
+    "signal_type": "BUILDER_CASE_STUDY",
+    "body_preview": "kept seeing the same wall with small b2b apps: building the product is fine, but finding actual paying customers is a mess..  so i put together a full prospecting setup specifically around that problem  it basically handles lead collection, dataset cleaning, deduplication, identifying digital gaps, scoring prospects, and tracking pipeline outreach without needing 5 different tools  definitely built this for solo founders and micro-saas guys who dont have a full sales team or big budget to burn..   for anyone building a small b2b saas, how are you currently finding companies that fit your icp? ",
+    "permalink": "/r/SaaS/comments/1wgchfg/i_built_a_lead_gen_tool_for_microsaas_founders/"
+  },
+  {
+    "id": "1wgbacb",
+    "sub": "SaaS",
+    "author": "snake_jazzing",
+    "title": "Anyone else get exhausted trying to stitch 4 different SaaS apps together just for basic data intake?",
+    "signal_type": "GENERAL_DISCUSSION",
+    "body_preview": "I've been dealing with this headache lately and wanted to see how others handle it. Most early-stage setups end up duct-taped together: one tool for forms, another for e-signs, something else for storage, and then a spreadsheet to track where everything is. Anyone tried Goodbinder? How was it for you?  The overhead and copy-paste errors get out of hand real fast, especially when you're just trying to move fast on onboarding or client intake.  Curious how you guys are managing data collection without bloating your stack. Are you using an all-in-one platform, or are you managing multiple apps? W",
+    "permalink": "/r/SaaS/comments/1wgbacb/anyone_else_get_exhausted_trying_to_stitch_4/"
+  },
+  {
+    "id": "1wfyvq0",
+    "sub": "n8n",
+    "author": "Urinzi",
+    "title": "Can I do lead generation with just local hosted n8n?",
+    "signal_type": "GENERAL_DISCUSSION",
+    "body_preview": "I currently have list of leads I want to automate and send emails. Would it be possible with just that only or I need some paid tools to use?",
+    "permalink": "/r/n8n/comments/1wfyvq0/can_i_do_lead_generation_with_just_local_hosted/"
+  },
+  {
+    "id": "1wepzda",
+    "sub": "automation",
+    "author": "Icy-Singer-6934",
+    "title": "Built an AI lead qualifier in n8n \u2014 scores leads 1-10 vs my ICP, routes HOT/WARM/COLD, auto-replies. Sharing the structure + prompt approach",
+    "signal_type": "BUILDER_CASE_STUDY",
+    "body_preview": "Been running this for a while for my agency, figured the structure might help others.     Flow:  Form Trigger -> Set node with my \"ideal customer\" in plain English (business, ideal client, deal breakers, booking link) -> Basic LLM Chain -> Code node to parse JSON safely -> Switch on tier -> Slack + Gmail + Sheets     Things that made the biggest difference:     1. Putting the ICP in a Set node instead of hardcoding it in the prompt. Now I tweak it in 10 seconds without touching the prompt.     2. Asking for a JSON with score + tier + reasons + next\\_action + reply\\_subject + reply\\_body in ONE",
+    "permalink": "/r/automation/comments/1wepzda/built_an_ai_lead_qualifier_in_n8n_scores_leads/"
+  },
+  {
+    "id": "1wcunie",
+    "sub": "automation",
+    "author": "sibraan_",
+    "title": "How to automate B2B lead pipeline without duct-taping 5 different tools together",
+    "signal_type": "BUILDER_CASE_STUDY",
+    "body_preview": "The standard modern GTM stack has become an operational nightmare where a typical signal-based setup usually looks like this:  1. One tool to scrape job postings or social mentions. 2. Webhooks pushed into Zapier or Make. 3. An LLM API call to parse text and guess the company name. 4. A waterfall enrichment tool to find contact emails. 5. A cold sequencing tool to trigger the email.  On paper this looks like efficient automation but in production, it\u2019s a fragile pipeline and the moment an API schema updates, a scraper hits a rate it or proxy rotation fails, the entire workflow breaks silently ",
+    "permalink": "/r/automation/comments/1wcunie/how_to_automate_b2b_lead_pipeline_without/"
+  },
+  {
+    "id": "1wcn21a",
+    "sub": "automation",
+    "author": "cosankov",
+    "title": "In almost 10 years of leading outbound teams, I found that all the automation \u201ctactics\u201d that made quick money had a short half-life",
+    "signal_type": "BUILDER_CASE_STUDY",
+    "body_preview": "Something I've seen play out exactly the same in the B2B business is the quick succession of fads that generate traction seemingly out of nowhere and aim for that brief popularity of being the ones that have \u201ccracked the code\u201d. Whatever \u201ccode\u201d means at the time is entirely contextual but it's usually far less dramatic than it sounds, even if it does have a compounding positive effect in implementation for those that realized it. But those same automations that turned quick buck in a quarter also tended to decay and eventually stop being profitable by the next year, which is an odd phenomenon. ",
+    "permalink": "/r/automation/comments/1wcn21a/in_almost_10_years_of_leading_outbound_teams_i/"
+  },
+  {
+    "id": "1wch7hp",
+    "sub": "n8n",
+    "author": "Other-Percentage-764",
+    "title": "Spent days building an n8n scraper for real estate leads \u2014 then found a competitor tool that already does it better. Pivot or push through?",
+    "signal_type": "GENERAL_DISCUSSION",
+    "body_preview": "  I am developing automation solutions for real estate agencies on my own. I identified a gap in lead generation (agencies pay for property owner contact details) and built an OLX scraper\u2014using n8n, ScrapingBee, Postgres, and AI-based classification\u2014to validate the concept before a meeting with a client. I faced numerous hurdles\u2014bot detection, missing phone numbers, and fake \"owner\" listings posted by real estate agents\u2014yet I still delivered a raw list, only to discover that the potential client already uses a mature, integrated competitor tool that handles this better. I\u2019m looking for an outs",
+    "permalink": "/r/n8n/comments/1wch7hp/spent_days_building_an_n8n_scraper_for_real/"
+  },
+  {
+    "id": "1waucno",
+    "sub": "n8n",
+    "author": "Limbox0",
+    "title": "Built a lead-scoring + personalized-outreach workflow \u2014 here's the exact node chain",
+    "signal_type": "GENERAL_DISCUSSION",
+    "body_preview": "Code: [https://gist.github.com/Zatma0/d7624741619ea02df3eb7140bdd4e1ef](https://gist.github.com/Zatma0/d7624741619ea02df3eb7140bdd4e1ef)     Kept seeing the same failure mode with lead follow-up: either everyone gets the same generic template (feels lazy, converts badly) or someone manually reads every submission to prioritize (doesn't scale past a handful a day).     Ended up building this instead: Webhook trigger to AI scores the lead against your ICP and drafts an opener pulled from something specific they actually wrote, then every lead gets logged regardless of score (so nothing falls thr",
+    "permalink": "/r/n8n/comments/1waucno/built_a_leadscoring_personalizedoutreach_workflow/"
+  },
+  {
+    "id": "1watr9c",
+    "sub": "n8n",
+    "author": "VeterinarianBig9343",
+    "title": "Automated lead-tracking workflow using n8n",
+    "signal_type": "BUILDER_CASE_STUDY",
+    "body_preview": "[workflow for \\\\\"form\\\\\" leads](https://preview.redd.it/v9b98u55qboh1.png?width=1552&format=png&auto=webp&s=107fa13658a762e47b1f4c64b5648e9bc29f071f)  [workflow for \\\\\"email\\\\\" leads](https://preview.redd.it/a8ptv196qboh1.png?width=1477&format=png&auto=webp&s=3e4edb1eefe5216d49c7cd21ebd88b2457d8d980)  A small consulting business was constantly missing potential customers.  Not because they didn't care, but because leads coming through website forms and email were getting buried, forgotten, or followed up on days too late.  So, I built an **automated lead-tracking workflow using n8n** to solve ",
+    "permalink": "/r/n8n/comments/1watr9c/automated_leadtracking_workflow_using_n8n/"
+  },
+  {
+    "id": "1waprm6",
+    "sub": "n8n",
+    "author": "AserNasr",
+    "title": "Free Google Maps lead scraper for n8n \u2014 the entire workflow is free to run, with no paid APIs or services",
+    "signal_type": "GENERAL_DISCUSSION",
+    "body_preview": "I made a Google Maps leads scraper that doesn't use paid APIs, meaning it'll never charge you anything aside from the computer you're running it on. You submit a form with two fields, category and location, and it returns the business name, rating, address, phone number, and website. It then deduplicates these leads and adds them to Google Sheets. Again, it's completely free to download AND to continuously use.  The URL for the free n8n template is [here](https://n8n.io/workflows/18789-collect-and-deduplicate-local-business-leads-from-google-maps-with-figranium-and-google-sheets/) and the URL ",
+    "permalink": "/r/n8n/comments/1waprm6/free_google_maps_lead_scraper_for_n8n_the_entire/"
+  },
+  {
+    "id": "1wa22z8",
+    "sub": "automation",
+    "author": "Dizzy_Badger_9294",
+    "title": "Has anyone solved the 'missed calls' problem with AI?",
+    "signal_type": "BUSINESS_OWNER_PAIN",
+    "body_preview": "We've been looking at how many inbound calls we miss outside of normal hours, during spikes or simply because the right person isn\u2019t available. It\u2019s enough that we suspect there\u2019s a real cost attached to it when it comes to lost business/renewals etc. The harder part is figuring out whether those missed calls genuinely represent lost opportunities and whether solving the problem is worth adding another system to the stack.      So now the question is whether something like ElevenLabs or Bland could cover that gap and give us closer to 24/7 coverage without having to staff a call center around ",
+    "permalink": "/r/automation/comments/1wa22z8/has_anyone_solved_the_missed_calls_problem_with_ai/"
+  },
+  {
+    "id": "1w9oqxk",
+    "sub": "automation",
+    "author": "fallart_live",
+    "title": "What are clients actually paying you to automate?",
+    "signal_type": "BUSINESS_OWNER_PAIN",
+    "body_preview": "Hey everyone,  I'm a software developer currently exploring the AI automation space.  I've spent the last few weeks talking directly to small businesses to understand where automation could genuinely create value, rather than building another AI tool and then trying to find a problem for it.  One thing I'm finding surprisingly difficult is separating problems that businesses *complain about* from problems they're actually willing to **pay to solve**.  So I'd love to hear from people who are already selling automation services to businesses.  Without sharing anything confidential about your cli",
+    "permalink": "/r/automation/comments/1w9oqxk/what_are_clients_actually_paying_you_to_automate/"
+  },
+  {
+    "id": "1w9cx85",
+    "sub": "n8n",
+    "author": "Shoddy_Branch5364",
+    "title": "Hooked up Vapi to n8n and WhatsApp to handle restaurant table bookings over the phone [JSON in GitHub]",
+    "signal_type": "GENERAL_DISCUSSION",
+    "body_preview": "Hey everyone,  We created an n8n workflow for a restaurant group that was struggling to keep up with phone bookings during busy dinner hours. Instead of relying on pre-made SaaS solutions, we wanted to have complete control over the data and logic, so we connected Vapi directly to our self-hosted n8n and WhatsApp Cloud API.  Here is a breakdown of the setup and the workflow JSON if you want to build or adapt something similar.  **The setup**  * n8n (self-hosted Docker instance) * [Vapi.ai](http://Vapi.ai) for handling the inbound call and function calling * Twilio SIP for routing the phone num",
+    "permalink": "/r/n8n/comments/1w9cx85/hooked_up_vapi_to_n8n_and_whatsapp_to_handle/"
+  },
+  {
+    "id": "1w8t3di",
+    "sub": "automation",
+    "author": "Monu_25",
+    "title": "Trying to automate theClay -> cold email handoff so leads dont sit in a spreadsheet purgatory for 2 days",
+    "signal_type": "GENERAL_DISCUSSION",
+    "body_preview": "Growth role at a 25-person B2B SaaS. Our current process: pull leads, enrich inclay (waterfall enrichment, some intent signals), export CSV, manually upload to our sending tool, launch. This works but the manual export/upload step means leads sit for a day or two between enrichment and actually entering a sequence, which matters when the intent signal is time-sensitive (like a funding announcement or a job change trigger).   Want to automate the handoff so enriched leads flow straight into a sequence without the manual CSV step, ideally same-day.   Trying to figure out:   \\* does this need a n",
+    "permalink": "/r/automation/comments/1w8t3di/trying_to_automate_theclay_cold_email_handoff_so/"
+  },
+  {
+    "id": "1w81t6u",
+    "sub": "n8n",
+    "author": "_no__regrets_",
+    "title": "Built a full Cafe Management System - Handles bookings, orders, payments and customer retention with an Operating Dashboard",
+    "signal_type": "GENERAL_DISCUSSION",
+    "body_preview": "Most cafe owners are running their entire business on WhatsApp manually.  Table bookings. Order confirmations. Customer follow-ups. All done by hand, one message at a time.  So I spent a few weeks building the whole thing out on n8n.    **Here's what the system actually does:**  Customer messages on WhatsApp \u2192 the AI agent reads the intent \u2192 routes it to the right flow automatically. No human in the loop.  **For Booking:**      Customer asks for a table, the system checks live availability, creates the reservation, and fires a confirmation back all before the owner even sees the message.  **Fo",
+    "permalink": "/r/n8n/comments/1w81t6u/built_a_full_cafe_management_system_handles/"
+  },
+  {
+    "id": "1w81o2q",
+    "sub": "n8n",
+    "author": "_no__regrets_",
+    "title": "Built a complete cafe management system on n8n  voice booking, WhatsApp AI, ordering, retention. All automated",
+    "signal_type": "GENERAL_DISCUSSION",
+    "body_preview": "Most cafe owners are running their entire business on WhatsApp manually.  Table bookings. Order confirmations. Customer follow-ups. All done by hand, one message at a time.     So I spent a few weeks building the whole thing out on n8n.    **Here's what the system actually does:**  Customer messages on WhatsApp \u2192 the AI agent reads the intent \u2192 routes it to the right flow automatically. No human in the loop.  **For Booking:**      Customer asks for a table, the system checks live availability, creates the reservation, and fires a confirmation back all before the owner even sees the message.  *",
+    "permalink": "/r/n8n/comments/1w81o2q/built_a_complete_cafe_management_system_on_n8n/"
+  },
+  {
+    "id": "1w7amlx",
+    "sub": "n8n",
+    "author": "Left-Blackberry-1536",
+    "title": "How can I improve error handling and duplicate lead detection in this n8n workflow?",
+    "signal_type": "BUILDER_CASE_STUDY",
+    "body_preview": "I built this lead capture workflow using n8n as a personal learning project.  The workflow receives lead details through a webhook, validates the input, saves the lead information to Google Sheets, and sends a Telegram notification to the team.  Workflow:  Webhook \u2192 Validate Lead \u2192 Save to Google Sheets \u2192 Notify via Telegram  Technologies:  n8n, Webhooks, Google Sheets, Telegram Bot API, and REST APIs.  I am looking for technical feedback on:  \\- Duplicate lead detection  \\- Error handling for failed API calls  \\- Validation of missing or invalid fields  \\- Preventing duplicate notifications  ",
+    "permalink": "/r/n8n/comments/1w7amlx/how_can_i_improve_error_handling_and_duplicate/"
+  },
+  {
+    "id": "1w62rez",
+    "sub": "automation",
+    "author": "dominator__45",
+    "title": "BRING CLIENT , TAKE % OF MRR FOR LIFE TILL CLIENT IS THERE.",
+    "signal_type": "BUSINESS_OWNER_PAIN",
+    "body_preview": "I\u2019m building an AI voice-agent agency focused on automating inbound phone calls 24/7, handle common questions, qualify leads, collect customer information, book appointments. it can also be connected to existing crms, calendars, and other business systems.  OUR ICP : healthcare clinics , real estate agencies , insurance companies , and any businesses whose revenue is affected through missed calls.  We handle the product, setup, deployment, and support \u2014 you\u2019d primarily help us with distribution. THATS IT !!!!!",
+    "permalink": "/r/automation/comments/1w62rez/bring_client_take_of_mrr_for_life_till_client_is/"
+  },
+  {
+    "id": "1w5ekla",
+    "sub": "automation",
+    "author": "Natural-Boss6465",
+    "title": "I interviewed an electrical contractor about AI. The most useful automations were surprisingly boring.",
+    "signal_type": "BUSINESS_OWNER_PAIN",
+    "body_preview": "One of the more interesting AI use cases I've seen lately has almost nothing to do with replacing people.  I recently interviewed Brian McKee, who runs an electrical contracting company, about how they're using AI and automation inside the business.  **The best use of AI in this electrical company wasn\u2019t replacing people**  What surprised me was how boring most of the useful stuff was.  Lead follow-up. Missed calls. Repetitive customer communication. Administrative tasks.  The idea wasn\u2019t to replace the people doing the work. It was to remove the repetitive work that kept those people from spe",
+    "permalink": "/r/automation/comments/1w5ekla/i_interviewed_an_electrical_contractor_about_ai/"
+  },
+  {
+    "id": "1w4pkf2",
+    "sub": "automation",
+    "author": "jakeinmn",
+    "title": "Where do professionals leadgen marketing automations hang out?",
+    "signal_type": "GENERAL_DISCUSSION",
+    "body_preview": "I'm unsure where to post to, but I am looking for an AI expert that has built outreach bots and agents.       I've checked other subs and discords, but so far its a lot of novice people who want to build an automation but never started a business before.  I basically build automations and sell them, but what seems to work the most are selling agents that generate their own business. As an American I just get on sales calls, fetch a high price, set it up and move onto the next one.",
+    "permalink": "/r/automation/comments/1w4pkf2/where_do_professionals_leadgen_marketing/"
+  },
+  {
+    "id": "1w4cato",
+    "sub": "automation",
+    "author": "twodllrs99",
+    "title": "Automate lead response",
+    "signal_type": "GENERAL_DISCUSSION",
+    "body_preview": "",
+    "permalink": "/r/automation/comments/1w4cato/automate_lead_response/"
+  },
+  {
+    "id": "1w3jot7",
+    "sub": "automation",
+    "author": "sibraan_",
+    "title": "Which software helps automate lead generation processes? (And where most automations break)",
+    "signal_type": "GENERAL_DISCUSSION",
+    "body_preview": "When teams talk about automating lead gen, 90% of the time they just mean automating cold email sending so they set up 10 domains, buy a static database of 5000 contacts, connect a sequencer and hit send. Within a month, bounce rates spike, domain health drops and reply rates sit below 1% cause the outreach has zero timing context.  Real lead gen automation works much better when you automate timing detection and intent discovery before any message is sent and the software landscape for this generally splits into two approaches:  1, Autonomous intent & signal discovery (Scale Intelligence): th",
+    "permalink": "/r/automation/comments/1w3jot7/which_software_helps_automate_lead_generation/"
+  },
+  {
+    "id": "1vzsrey",
+    "sub": "n8n",
+    "author": "n8n_automations",
+    "title": "Built a simple lead-capture automation: form submission \u2192 Google Sheets \u2192 instant email alert",
+    "signal_type": "GENERAL_DISCUSSION",
+    "body_preview": "Hey everyone, wanted to share a small n8n workflow I put together, in case it's useful to someone here.  The problem: when a form gets submitted on a website, you usually want that data logged somewhere AND want to know about it immediately \u2014 but doing both manually (or with clunky native form tools) is annoying.  The workflow:  1. Webhook receives the form submission (name, email, message) 2. Appends the data as a new row in a Google Sheet, with a timestamp 3. Sends an email notification right away with the lead's details  Nothing fancy, but it's reliable and took under an hour to set up. Wor",
+    "permalink": "/r/n8n/comments/1vzsrey/built_a_simple_leadcapture_automation_form/"
+  },
+  {
+    "id": "1vyzsce",
+    "sub": "automation",
+    "author": "ur_mayankgupta",
+    "title": "I got tired of IG outreach bots getting banned in 2 days. So I spent 3 months building an AI setter that uses computer vision and local llms to filter leads before DMing.",
+    "signal_type": "GENERAL_DISCUSSION",
+    "body_preview": "",
+    "permalink": "/r/automation/comments/1vyzsce/i_got_tired_of_ig_outreach_bots_getting_banned_in/"
+  },
+  {
+    "id": "1vywta1",
+    "sub": "n8n",
+    "author": "_no__regrets_",
+    "title": "Built a full AI automation system for a law firm on n8n - intake, voice calls, contract review, follow-ups",
+    "signal_type": "GENERAL_DISCUSSION",
+    "body_preview": "Law firms have a problem nobody talks about.  Dozens of client messages coming in daily.       Documents sitting unread. Court deadlines getting tracked on spreadsheets. Follow-ups happening only when someone remembers.  I spent weeks turning all of that into one n8n workflow.     Here's what it actually does across 5 modules:  **Module 1 - Smart Client Intake**      Enquiry comes in via website or WhatsApp. Groq reads the issue summary and classifies it  Criminal, Civil, Family, Corporate, Property and more. Scores the lead Hot/Warm/Cold   Lawyer gets a Telegram ping with the full breakdown i",
+    "permalink": "/r/n8n/comments/1vywta1/built_a_full_ai_automation_system_for_a_law_firm/"
+  },
+  {
+    "id": "1vy1csc",
+    "sub": "n8n",
+    "author": "Fearless_Check_9034",
+    "title": "My first complex automation: an AI agent that scores inbound leads and auto-books calls for hot ones",
+    "signal_type": "GENERAL_DISCUSSION",
+    "body_preview": "Just finished my third \"real\" build and wanted to share since I learned more from this one than the first two combined.  The idea: a lead fills out a form \u2192 AI reads the message and scores it Hot/Warm based on budget, urgency, and company size \u2192 depending on the score, it either creates a HubSpot deal and books a discovery call automatically, sends a nurture email, or just gets logged for later.  [https://github.com/SalahAmm/n8n-portfolio/tree/master/lead-qualifier](https://github.com/SalahAmm/n8n-portfolio/tree/master/lead-qualifier)",
+    "permalink": "/r/n8n/comments/1vy1csc/my_first_complex_automation_an_ai_agent_that/"
+  },
+  {
+    "id": "1vy1ac7",
+    "sub": "n8n",
+    "author": "Fearless_Check_9034",
+    "title": "My first complex automation: an AI agent that scores inbound leads and auto-books calls for hot ones",
+    "signal_type": "GENERAL_DISCUSSION",
+    "body_preview": "Just finished my third \"real\" build and wanted to share since I learned more from this one than the first two combined.  The idea: a lead fills out a form \u2192 AI reads the message and scores it Hot/Warm based on budget, urgency, and company size \u2192 depending on the score, it either creates a HubSpot deal and books a discovery call automatically, sends a nurture email, or just gets logged for later.  [https://github.com/SalahAmm/n8n-portfolio/tree/master/lead-qualifier](https://github.com/SalahAmm/n8n-portfolio/tree/master/lead-qualifier)",
+    "permalink": "/r/n8n/comments/1vy1ac7/my_first_complex_automation_an_ai_agent_that/"
+  },
+  {
+    "id": "1vxtsvd",
+    "sub": "automation",
+    "author": "aadil_aiautomation",
+    "title": "Curious what repetitive task eats the most time in your week  invoicing, replying to leads, data entry, something else like some grand all doing system? Trying to understand what people actually struggle with day to day.",
+    "signal_type": "GENERAL_DISCUSSION",
+    "body_preview": "",
+    "permalink": "/r/automation/comments/1vxtsvd/curious_what_repetitive_task_eats_the_most_time/"
+  },
+  {
+    "id": "1vx1wu0",
+    "sub": "automation",
+    "author": "sibraan_",
+    "title": "Which software helps automate lead generation processes?",
+    "signal_type": "GENERAL_DISCUSSION",
+    "body_preview": "Whenever we look for software to automate lead gen, we usually start by automating the wrong part of the funnel where the default playbook is typically: scrape a list of emails from a directory, plug it into an automated sequencer and blast 1000 messages a day. By week three domain deliverability crashes, reply rates hover below 1% and the team is back to square one.  If you look at where modern lead gen automation works, the challenge is usually the automating the intent detection and context layer before outreach ever happens. In practice, the software approaches generally split into two mai",
+    "permalink": "/r/automation/comments/1vx1wu0/which_software_helps_automate_lead_generation/"
+  },
+  {
+    "id": "1vwlcgz",
+    "sub": "automation",
+    "author": "visionautomatisation",
+    "title": "How do you handle email leads during the day when you're busy on site?",
+    "signal_type": "GENERAL_DISCUSSION",
+    "body_preview": "",
+    "permalink": "/r/automation/comments/1vwlcgz/how_do_you_handle_email_leads_during_the_day_when/"
+  },
+  {
+    "id": "1vu4go9",
+    "sub": "n8n",
+    "author": "Mission-Dentist-5971",
+    "title": "How can I automate commenting on leads\u2019 recent LinkedIn posts?",
+    "signal_type": "GENERAL_DISCUSSION",
+    "body_preview": "Hi everyone,   I have a task I\u2019m trying to automate and could use some advice.   I have a lead list exported from Apollo with people\u2019s names and LinkedIn profiles. The goal is to visit each person\u2019s LinkedIn profile, find their most recent post, and leave a relevant comment on it.   Has anyone here automated something like this with n8n? If so, what tools or approach would you recommend?   Would appreciate any pointers!",
+    "permalink": "/r/n8n/comments/1vu4go9/how_can_i_automate_commenting_on_leads_recent/"
+  },
+  {
+    "id": "1vtq9lw",
+    "sub": "automation",
+    "author": "Icy-Collar-9283",
+    "title": "audited a wireless retailer's crm last month, they had 4 active phone numbers and not one of them texted back a missed call",
+    "signal_type": "GENERAL_DISCUSSION",
+    "body_preview": "client runs a wireless retail business. multiple locations, decent call volume, paying for a real crm, the kind with full sms capability built in and already verified for business texting  four phone numbers on the account. primary line, secondary line, a toll free number and a google tracking number  zero of them had missed call text back turned on  not misconfigured. not broken. just never turned on. the feature was sitting inside a tool they were already paying for  so every single missed call on any of those four numbers just ended. no text, no tag, no internal notification, no record that",
+    "permalink": "/r/automation/comments/1vtq9lw/audited_a_wireless_retailers_crm_last_month_they/"
+  },
+  {
+    "id": "1vsbxjp",
+    "sub": "automation",
+    "author": "Saas-N-AI-Obsessed",
+    "title": "SMM Dealfinder, SaaS is only leads looking for our services, SaaS, SMM, automations. Etc. You can choose to find leads and it tells you what they're looking for n need, an their budget",
+    "signal_type": "GENERAL_DISCUSSION",
+    "body_preview": "",
+    "permalink": "/r/automation/comments/1vsbxjp/smm_dealfinder_saas_is_only_leads_looking_for_our/"
+  },
+  {
+    "id": "1vrid84",
+    "sub": "n8n",
+    "author": "TheFamousHesham",
+    "title": "So... I'm an n8n Verified Creator and Cloudflare Workflow/Worker automation engineer. I publish n8n templates on my creator profile... how do you guys actually turn these templates that you create into business leads?",
+    "signal_type": "GENERAL_DISCUSSION",
+    "body_preview": "I'm getting to the point where I'm starting to think that n8n may just be too saturated for the demand levels and I'm starting to feel that perhaps I should focus on Cloudflare more.  Thoughts?",
+    "permalink": "/r/n8n/comments/1vrid84/so_im_an_n8n_verified_creator_and_cloudflare/"
+  },
+  {
+    "id": "1vr1qz0",
+    "sub": "n8n",
+    "author": "beliketrilok",
+    "title": "Need Help! Built real n8n/AI automation (WhatsApp API, Gemini parsing, lead pipelines) but no formal GTM title\u2014does this read somewhere near \"GTM engineer,\" and what should I build next?",
+    "signal_type": "BUSINESS_OWNER_PAIN",
+    "body_preview": "I've spent the last few months building GTM-adjacent automation systems and want an honest read on where I actually stand.  **What I've built:**  * A 5-workflow real estate lead system: lead intake with dedup and scoring from various sources, writes to a CRM layer, a WhatsApp Cloud API bot that qualifies leads conversationally, a nurture sequence, site-visit scheduling with real calendar booking, and a reporting rollup\u2014all tested end-to-end against real Meta and Google infrastructure, not mock data. * From that, landed an actual sales call with a prospective client, which reshaped the build.  ",
+    "permalink": "/r/n8n/comments/1vr1qz0/need_help_built_real_n8nai_automation_whatsapp/"
+  },
+  {
+    "id": "1vqloka",
+    "sub": "n8n",
+    "author": "No-Reference1385",
+    "title": "How do you review hundreds of leads in n8n?",
+    "signal_type": "GENERAL_DISCUSSION",
+    "body_preview": "I'm building a lead gen workflow in n8n that produces hundreds of leads, and I'm not sure how people handle the review part.  Ideally I want to:  * quickly label leads good/bad * tell it why something is bad, so it stops making the same mistake * gradually automate the obvious ones and only review weird cases  For example, if I reject 10 agencies, I'd rather just say \"no agencies from now on\" than keep rejecting them.  How do you guys do this in practice? Airtable/Sheets? A separate UI? Do you update the n8n workflow itself when your criteria change?",
+    "permalink": "/r/n8n/comments/1vqloka/how_do_you_review_hundreds_of_leads_in_n8n/"
+  },
+  {
+    "id": "1vq87ef",
+    "sub": "n8n",
+    "author": "beliketrilok",
+    "title": "Built a full lead-gen + 3-email drip campaign automation in n8n (trying to bypass instantly/clay)\u2014sharing everything that I built. Need help in the deliverability fight that I'm still losing",
+    "signal_type": "BUSINESS_OWNER_PAIN",
+    "body_preview": "**The goal:** automate cold outreach \u2014 source business leads, then run them through a proper 3-email sequence (Day 0 \u2192 Day 3 \u2192 Day 7 \"breakup\" email) instead of one-off blasts.  **Stack:**  * Firecrawl for lead sourcing (pulling name + email straight from search-result snippets\u2014way cheaper than full-page scraping) * A separate n8n workflow hitting the Google Places API for additional local-business leads (shared a post regarding the same a few days ago) * Google Sheets as the lightweight CRM / sequence-state tracker * n8n + Gmail node for the actual sending and reply detection  **The pipeline ",
+    "permalink": "/r/n8n/comments/1vq87ef/built_a_full_leadgen_3email_drip_campaign/"
+  },
+  {
+    "id": "1vpjn5h",
+    "sub": "n8n",
+    "author": "OpticoraAi",
+    "title": "How I automated customer replies + lead capture for client websites using n8n + Gemini",
+    "signal_type": "GENERAL_DISCUSSION",
+    "body_preview": "",
+    "permalink": "/r/n8n/comments/1vpjn5h/how_i_automated_customer_replies_lead_capture_for/"
+  },
+  {
+    "id": "1vpfx8w",
+    "sub": "n8n",
+    "author": "DifficultyOk2618",
+    "title": "[Workflow Included] built a quick n8n workflow for DACH lead enrichment (Extracts Impressum, Gesch\u00e4ftsf\u00fchrer, USt-ID into Sheets)",
+    "signal_type": "GENERAL_DISCUSSION",
+    "body_preview": "hey everyone,  was working on some DACH lead gen recently and got super annoyed that standard tools like Apollo or Hunter barely get German/Austrian company details right. They almost always miss the HRB, USt-ID, or the actual Gesch\u00e4ftsf\u00fchrer from the Impressum page.  so I put together a quick 3-node n8n workflow that takes website URLs from a sheet and runs them through a dedicated imprint parser API I've been tweaking.  What it pulls automatically:  * Company Name & Legal Form (GmbH, AG, etc.) * Managing Directors (Gesch\u00e4ftsf\u00fchrer) * Full Address (Street, PLZ, City) * USt-ID & HRB numbers * ",
+    "permalink": "/r/n8n/comments/1vpfx8w/workflow_included_built_a_quick_n8n_workflow_for/"
+  },
+  {
+    "id": "1vpei7k",
+    "sub": "n8n",
+    "author": "DifficultyOk2618",
+    "title": "[Workflow Included] Automatic DACH B2B Lead Enrichment (Extract Impressum, Managing Directors, VAT-ID into Google Sheets)",
+    "signal_type": "GENERAL_DISCUSSION",
+    "body_preview": "",
+    "permalink": "/r/n8n/comments/1vpei7k/workflow_included_automatic_dach_b2b_lead/"
+  },
+  {
+    "id": "1vo2dto",
+    "sub": "n8n",
+    "author": "beliketrilok",
+    "title": "I built a free lead-gen pipeline that scrapes Google Maps \u2192 finds business emails \u2192 drops everything in a spreadsheet (n8n + Google Places API)",
+    "signal_type": "BUILDER_CASE_STUDY",
+    "body_preview": "Wanted to share a project I just finished building, mostly because the debugging process taught me more than the actual build did.  **The goal:**\u00a0Get a spreadsheet of local businesses (dentists, in my case) with name, phone, website,\u00a0*and*\u00a0email\u2014using free/near-free tools only.  **The catch:**\u00a0Google's Places API doesn't give you email addresses. At all. It gives you name, address, phone, and website\u2014that's it. So the real project was two pipelines stitched together.  # The stack  * **n8n**\u00a0(self-hosted, Docker) as the orchestration layer * **Google Places API (New)**\u00a0\u2014 Text Search + Place Det",
+    "permalink": "/r/n8n/comments/1vo2dto/i_built_a_free_leadgen_pipeline_that_scrapes/"
+  },
+  {
+    "id": "1vnq8dl",
+    "sub": "n8n",
+    "author": "One-Guidance-5813",
+    "title": "Ai booking chatbot what u recommend to upgrade",
+    "signal_type": "GENERAL_DISCUSSION",
+    "body_preview": "",
+    "permalink": "/r/n8n/comments/1vnq8dl/ai_booking_chatbot_what_u_recommend_to_upgrade/"
+  },
+  {
+    "id": "1vnj3b9",
+    "sub": "n8n",
+    "author": "stuckatit16",
+    "title": "How would you handle notification failures in an internal AI workflow without creating duplicate or misleading updates?",
+    "signal_type": "GENERAL_DISCUSSION",
+    "body_preview": "I\u2019m building an internal operations orchestration system, and I\u2019ve been working on the notification layer recently.  The basic flow looks like this:  A previous routing workflow receives an employee request, determines where it needs to go, and then calls this notification workflow.  From there, an AI agent gets the request plus the routing context and produces the information needed for the notifications.  The workflow then sends two different messages:  * The assigned team receives the request, relevant context, and what they\u2019re expected to handle. * The employee who raised the request recei",
+    "permalink": "/r/n8n/comments/1vnj3b9/how_would_you_handle_notification_failures_in_an/"
+  },
+  {
+    "id": "1vnbjvz",
+    "sub": "n8n",
+    "author": "justvalen",
+    "title": "I built a leads workflow that scrapes and scores businesses by how bad their website is",
+    "signal_type": "BUSINESS_OWNER_PAIN",
+    "body_preview": "I built a weekly n8n workflow that scrapes local businesses that need a website redesign, ranked by how weak their web presence actually is \u2014 not just by whether they showed up in a search.  **How it works**  1. **Setup (you run it once).**\u00a0Creates two n8n Data Tables \u2014 one for leads, one for a history of past searches. No separate database. 2. **Weekly trigger.**\u00a0An LLM picks a fresh business type and city each week, and it sees the results of every past search \u2014 leads found, how many came back hot \u2014 not just which segments were already tried. So it's not just avoiding repeats, it refines tow",
+    "permalink": "/r/n8n/comments/1vnbjvz/i_built_a_leads_workflow_that_scrapes_and_scores/"
+  },
+  {
+    "id": "1vn5qti",
+    "sub": "n8n",
+    "author": "Sensitive-End-1374",
+    "title": "I built an AI system that calls new leads and updates the CRM automatically",
+    "signal_type": "BUILDER_CASE_STUDY",
+    "body_preview": "",
+    "permalink": "/r/n8n/comments/1vn5qti/i_built_an_ai_system_that_calls_new_leads_and/"
+  },
+  {
+    "id": "1vmwqex",
+    "sub": "automation",
+    "author": "Delicious-Start-4707",
+    "title": "I built a free n8n workflow that turns Google Maps into a lead list",
+    "signal_type": "BUILDER_CASE_STUDY",
+    "body_preview": "I got tired of manually searching Google Maps, copying businesses into a spreadsheet, finding their websites, then hunting for contact details.  So I built a simple n8n workflow that does the whole thing automatically.  You give it searches like:  * \"Roofing companies\" + Dallas * \"Dentists\" + Chicago * \"Marketing agencies\" + London * \"Plumbers\" + New York  And it:  * searches Google Maps * pulls the businesses gets their website + phone * finds publicly available emails grabs social links when available * cleans the data * outputs a ready-to-use lead list  The workflow is completely free.  I b",
+    "permalink": "/r/automation/comments/1vmwqex/i_built_a_free_n8n_workflow_that_turns_google/"
+  },
+  {
+    "id": "1vmhziq",
+    "sub": "automation",
+    "author": "cosankov",
+    "title": "There is a part of the LinkedIn outreach you should never automate, and this goes for every automated outreach",
+    "signal_type": "BUSINESS_OWNER_PAIN",
+    "body_preview": "Automation earns its keep at the top of the funnel - finding the right people, sending the connection requests, running the first couple of follow-ups so you're not doing that by hand at 200+ a week. This is, generally, something most agencies and companies do because it\u2019s almost not feasible or it\u2019s too taxing to push a similar scale manually. However, there is a spot in that flow after which automating further has more downsides than benefits, and that spot is right after someone replies.  The main reason automating doesn\u2019t work beyond a prospect\u2019s reply is speed and judgment, and the number",
+    "permalink": "/r/automation/comments/1vmhziq/there_is_a_part_of_the_linkedin_outreach_you/"
+  },
+  {
+    "id": "1vlwc77",
+    "sub": "n8n",
+    "author": "Sea-Ingenuity5692",
+    "title": "[FREE] I built a turnkey n8n Instant Slack Alert workflow for high-intent B2B leads (JSON included)",
+    "signal_type": "BUILDER_CASE_STUDY",
+    "body_preview": "Hey everyone! \ud83d\udc4b    I wanted to share a clean, standalone n8n workflow I built to trigger instant push notifications to Slack whenever a high-intent B2B lead is detected.    What it does:  1. Webhook trigger receives lead payload  2. Formats lead data (Company Name, Lead Score 0-100, Industry, Insights)  3. Sends a real-time rich alert to your #sales-alerts Slack channel    I put the complete workflow JSON file in a public GitHub Gist so anyone can import it in 1 click:  \ud83d\udc49 [https://gist.github.com/JB2WIN/4d3f48528b4cd2696a99428442eae59a](https://gist.github.com/JB2WIN/4d3f48528b4cd2696a99428442",
+    "permalink": "/r/n8n/comments/1vlwc77/free_i_built_a_turnkey_n8n_instant_slack_alert/"
+  }
+]

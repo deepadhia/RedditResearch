@@ -1,0 +1,222 @@
+[
+  {
+    "id": "1wk9v1q",
+    "sub": "forhire",
+    "author": "LouieFixesStuff",
+    "title": "[Hiring] Remote Scheduling & Operations Assistant \u2014 RouteWorkz | $18/hr + Paid Trial",
+    "signal_type": "DIRECT_BUYER_HIRING",
+    "process": "Home services company hiring $18/hr human VA to answer phones and schedule jobs because techs are in the field.",
+    "wtp": "$18/hr + bonus (~$1,500 - $2,500/mo in human payroll)",
+    "disruption_risk": "HIGH (Real-time customer calls and booking dispatch require immediate daytime response).",
+    "offer_fit": "STRONG FIT: Replacing or augmenting an $18/hr ($1,500/mo) human scheduler with automated instant dispatch."
+  },
+  {
+    "id": "1wpn8tg",
+    "sub": "n8n",
+    "author": "winsbergrobert",
+    "title": "[Hiring] Freelance n8n Developer Needed to Build Omni-Channel Commercial Chatbot (Meta Apps + Web)",
+    "signal_type": "DIRECT_BUYER_HIRING",
+    "process": "Agency seeking freelance dev to build omni-channel chatbot for commercial clients (web + WhatsApp + CRM).",
+    "wtp": "Fixed project fee / hourly (negotiable budget for n8n dev)",
+    "disruption_risk": "MEDIUM (Commercial chatbot requires SLA; if down, client complains).",
+    "offer_fit": "STRONG FIT: Client willing to pay upfront technical setup for reliable omni-channel webhook pipeline."
+  },
+  {
+    "id": "1wrvrco",
+    "sub": "forhire",
+    "author": "ikey2013",
+    "title": "[Hiring] Part-Time Remote VA \u2014 Subcontractor Quote Collection for Government Contracting ($500/month)",
+    "signal_type": "DIRECT_BUYER_HIRING",
+    "process": "Government contractor paying VA hourly to manually track sub-quotes in email/spreadsheets.",
+    "wtp": "$15 - $20/hr part-time VA",
+    "disruption_risk": "LOW (Async government quote collection; 24h SLA is acceptable).",
+    "offer_fit": "POOR FIT: Requires human judgment reading complex RFP specs, not an instant SMS webhook."
+  },
+  {
+    "id": "1wquc4x",
+    "sub": "micro_saas",
+    "author": "eleanorcablee",
+    "title": "i read 1-star reviews of church, dental and vacation rental software for 2 weeks. here are 5 problems nobody in this sub is building for",
+    "signal_type": "BUSINESS_OWNER_PAIN",
+    "process": "1-star reviews of dental/clinic software showing leads lost during after-hours web submissions.",
+    "wtp": "$150 - $350/mo per location (incumbent SaaS price)",
+    "disruption_risk": "HIGH (Emergency dental/medical leads expect immediate sub-60s callback).",
+    "offer_fit": "STRONG FIT: Perfect target for automated webform -> SMS triage system."
+  },
+  {
+    "id": "1wvh8h1",
+    "sub": "n8n",
+    "author": "IluminityWebStudio",
+    "title": "[Help] Preventing duplicate leads when a CRM/API step fails",
+    "signal_type": "BUILDER_TECHNICAL_AUDIT",
+    "process": "SMB quote intake: webhook -> validate -> create CRM lead -> notify owner; fails on duplicate leads and network timeouts.",
+    "wtp": "Unstated (developer technical architecture query)",
+    "disruption_risk": "HIGH (If webhook drops duplicate leads during work hours, client loses customers).",
+    "offer_fit": "STRONG FIT: Exact architecture of the $1,200 setup (idempotent webhook + CRM deduplication queue)."
+  },
+  {
+    "id": "1wqlwma",
+    "sub": "n8n",
+    "author": "vxdant23",
+    "title": "I'm very confused \u2014 stuck on 2 things (webhook verify token + AI lying about bookings). Need help \ud83d\ude4f",
+    "signal_type": "BUILDER_TECHNICAL_AUDIT",
+    "process": "Dental clinic booking bot on WhatsApp: fails verify token handshake and AI hallucinates appointment slots.",
+    "wtp": "Unstated (developer client contract for dental clinic)",
+    "disruption_risk": "CRITICAL (Live WhatsApp agent hallucinating booking times causes immediate clinic embarrassment).",
+    "offer_fit": "HIGH RISK: Complex LLM booking chatbots hallucinate; instant deterministic SMS dispatch is vastly safer."
+  },
+  {
+    "id": "1wqfza7",
+    "sub": "n8n",
+    "author": "pitchdeck-john",
+    "title": "built a template that replies to form leads in under a minute, sharing the structure",
+    "signal_type": "BUILDER_TECHNICAL_AUDIT",
+    "process": "SMBs losing form leads because owner checks email 24h later; built sub-60-second instant SMS response template.",
+    "wtp": "$500 - $1,500 setup + $300/mo (agency template)",
+    "disruption_risk": "MEDIUM (Webhook intake runs passively; requires dead-letter retry queue to avoid urgent midday firefighting).",
+    "offer_fit": "STRONG FIT: Validated identical model ($500-$1,500 setup + retainer) for sub-60s form reply."
+  },
+  {
+    "id": "1uvhm69",
+    "sub": "automation",
+    "author": "abdullah30mph_",
+    "title": "$126k/yr is the average small business's missed-call leak. i built a text-back flow to plug it, here's the math for any business",
+    "signal_type": "BUILDER_TECHNICAL_AUDIT",
+    "process": "HVAC/trade shop: misses 20-50% inbound calls; 85% of callers never leave voicemail and hire next Google listing.",
+    "wtp": "Calculates $126k/yr in lost jobs; charges $800 setup + $250/mo",
+    "disruption_risk": "HIGH (Missed-call SMS text-back must fire in under 60 seconds; Twilio webhook failures trigger daytime calls).",
+    "offer_fit": "STRONG FIT: Quantified ROI ($126k/yr leak); business owner understands paying $350/mo to save $10k/mo."
+  },
+  {
+    "id": "1wrm0kz",
+    "sub": "SaaS",
+    "author": "VillageStrong958",
+    "title": "I\u2019m a sports coach and got tired of managing bookings through WhatsApp, so I built my own system",
+    "signal_type": "BUSINESS_OWNER_PAIN",
+    "process": "Sports coach spending 2 hours/day manually coordinating booking slots and Venmo/Stripe links over WhatsApp.",
+    "wtp": "Self-built to avoid $50 - $150/mo SaaS fees",
+    "disruption_risk": "LOW (Personal coaching bookings can be confirmed asynchronously in the evening).",
+    "offer_fit": "POOR FIT: Solo sports coach cannot justify $1,200 setup; prefers $30/mo off-the-shelf Calendly."
+  },
+  {
+    "id": "1wpvlhq",
+    "sub": "SaaS",
+    "author": "Unusual_Nobody_106",
+    "title": "What checks do you run before sending cold emails or ingesting leads into your CRM?",
+    "signal_type": "BUILDER_TECHNICAL_AUDIT",
+    "process": "SaaS founder: CRM lead intake polluted by bad emails and bounces, needing pre-ingestion validation.",
+    "wtp": "RapidAPI pay-per-call ($0.005/lookup)",
+    "disruption_risk": "LOW (Async batch CRM hygiene check; can run on nightly cron).",
+    "offer_fit": "POOR FIT: Commodity microservice API, not an SMB business outcome."
+  },
+  {
+    "id": "1wwpbgs",
+    "sub": "n8n",
+    "author": "Im_him_0",
+    "title": "Built an n8n system that turns hiring signals into personalized cold outreach",
+    "signal_type": "BUILDER_TECHNICAL_AUDIT",
+    "process": "B2B agency outbound: manual job board scraping and slow follow-ups; automated via n8n webhook pipeline.",
+    "wtp": "Replaces $349/mo Clay / Apollo subscriptions",
+    "disruption_risk": "LOW (Outbound batch prospecting; runs overnight or on schedule).",
+    "offer_fit": "MEDIUM FIT: Outbound pipeline rather than inbound dispatch."
+  },
+  {
+    "id": "1va0mi9",
+    "sub": "n8n",
+    "author": "Lucky_Projects",
+    "title": "built an ai solar advisor that qualifies homeowners and books the site survey itself (lovable + deepseek + n8n)",
+    "signal_type": "BUILDER_TECHNICAL_AUDIT",
+    "process": "Solar contractor: unqualified tire-kickers booking high-cost physical site survey visits.",
+    "wtp": "Saves $250 per wasted site survey visit",
+    "disruption_risk": "MEDIUM (Webform questionnaire; survey bookings synced to Google Calendar).",
+    "offer_fit": "STRONG FIT: High-ticket solar lead qualification saves $250 per wasted site visit."
+  },
+  {
+    "id": "1wepzda",
+    "sub": "automation",
+    "author": "Icy-Singer-6934",
+    "title": "Built an AI lead qualifier in n8n \u2014 scores leads 1-10 vs my ICP, routes HOT/WARM/COLD, auto-replies. Sharing the structure + prompt approach",
+    "signal_type": "BUILDER_TECHNICAL_AUDIT",
+    "process": "B2B agency: leads sitting in inbox; built automated AI ICP scorer (1-10) routing hot leads via webhook.",
+    "wtp": "Internal agency tool saving 10h/week",
+    "disruption_risk": "LOW (Async form scoring; owner reviews qualified leads periodically).",
+    "offer_fit": "STRONG FIT: Form triage and ICP routing for service agencies."
+  },
+  {
+    "id": "1wi5zal",
+    "sub": "forhire",
+    "author": "seocoin",
+    "title": "[Hiring] Office Manager \u2014 half office ops, half outreach \u2014 Lindenhurst, NY (Long Island, onsite, not remote) \u2014 $46K base + commission, $54-62K realistic year one",
+    "signal_type": "DIRECT_BUYER_HIRING",
+    "process": "Medical marketing agency hiring $46k-$62k/yr full-time office manager to manually email & call medical practices.",
+    "wtp": "$46,000 - $62,000/year (willing to pay massive human salary)",
+    "disruption_risk": "HIGH (In-house office operations requiring live 9-5 phone answering).",
+    "offer_fit": "POOR FIT: Requires physical on-site human office management in NY."
+  },
+  {
+    "id": "1wrenkm",
+    "sub": "smallbusiness",
+    "author": "Itsu1994",
+    "title": "Booking/payment help",
+    "signal_type": "BUSINESS_OWNER_PAIN",
+    "process": "New massage therapist: needs split booking/payment system between two independent practitioners sharing one clinic.",
+    "wtp": "Willing to pay $50 - $100/mo (Fresha alternative)",
+    "disruption_risk": "LOW (Independent clinic calendar booking; async payment processing).",
+    "offer_fit": "POOR FIT: New solo massage therapist lacks budget for custom setup."
+  },
+  {
+    "id": "1wutll8",
+    "sub": "automation",
+    "author": "Any_Assistant_4969",
+    "title": "What are you using to stay on top of follow ups ? any AI assistant for follow-ups you can recommend, would be really appreciated \ud83d\ude4f",
+    "signal_type": "BUSINESS_OWNER_PAIN",
+    "process": "SMB owner asking for AI follow-up tool because leads drop after initial discovery contact.",
+    "wtp": "Unstated (exploring SaaS tools)",
+    "disruption_risk": "LOW (Follow-up email sequence; 12-24h delay acceptable).",
+    "offer_fit": "MEDIUM FIT: Early exploratory stage; needs education."
+  },
+  {
+    "id": "1wofrmr",
+    "sub": "forhire",
+    "author": "TheRealRevive",
+    "title": "[HIRING] Full-Time Remote Sales Representative | Automotive PPF, Ceramic Coating, Tint & Wraps",
+    "signal_type": "DIRECT_BUYER_HIRING",
+    "process": "Automotive shop hiring full-time commission sales rep to call inbound ceramic coating/tint leads.",
+    "wtp": "$2,000 - $5,000/mo in sales rep commission/draw",
+    "disruption_risk": "HIGH (High-ticket car coating quotes require fast daytime call follow-up).",
+    "offer_fit": "STRONG FIT: High-ticket automotive shop losing ceramic coating leads."
+  },
+  {
+    "id": "1wpoevs",
+    "sub": "forhire",
+    "author": "FrescoBoomin7",
+    "title": "[Hiring] Remote Part-Time Cold Caller \u2013 Real Estate | $11/hr + bonuses | Tue\u2013Thu 3\u20136pm CST",
+    "signal_type": "DIRECT_BUYER_HIRING",
+    "process": "Real estate investor paying $11/hr cold caller to dial seller leads.",
+    "wtp": "$11/hr (up to $250/week = $1,000/mo)",
+    "disruption_risk": "LOW (Cold outbound calling in bounded afternoon block 3-6pm).",
+    "offer_fit": "POOR FIT: Outbound cold dialing, not inbound lead capture."
+  },
+  {
+    "id": "1whkfbx",
+    "sub": "developers_hire",
+    "author": "Opening_Ice_7318",
+    "title": "Hiring: Part-Time Web Developer for Tropical Tourism / WordPress & Server Manager | Remote | 4 Hours/Day",
+    "signal_type": "DIRECT_BUYER_HIRING",
+    "process": "Tropical tourism operator paying part-time web dev for booking engine and server management.",
+    "wtp": "Part-time developer hourly rate ($20 - $35/hr)",
+    "disruption_risk": "MEDIUM (Tourism website server management; outage requires emergency fix).",
+    "offer_fit": "MEDIUM FIT: Broad web dev / server admin retainer."
+  },
+  {
+    "id": "1wjmg4f",
+    "sub": "micro_saas",
+    "author": "Specialist_Agent3599",
+    "title": "6 saas ideas i found in reddit threads where people are begging for them",
+    "signal_type": "COMMUNITY_META_ANALYSIS",
+    "process": "Analysis of Reddit posts where service businesses beg for simple automated lead follow-up software.",
+    "wtp": "Unstated (meta-analysis of customer threads)",
+    "disruption_risk": "LOW (Meta-research).",
+    "offer_fit": "VALIDATION EVIDENCE: Proves persistent market demand for simpler follow-up tools."
+  }
+]

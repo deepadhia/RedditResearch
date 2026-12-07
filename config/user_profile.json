@@ -1,0 +1,39 @@
+{
+  "name": "Backend-Focused Full-Stack Developer",
+  "location": "India",
+  "experience_years": 3,
+  "daily_minutes": 30,
+  "career_target": {
+    "role": "Backend-Focused Full-Stack Engineer / Business Application Developer",
+    "positioning": "APIs, database design, admin panels, Stripe/payment integrations, dashboards, and transactional workflows",
+    "ctc_inr_lpa": "15-20 LPA",
+    "monthly_freelance_inr": "1,00,000+ INR",
+    "remote_preference": "Remote / International"
+  },
+  "core_technologies": [
+    "Node.js", "Express.js", "TypeScript", "JavaScript", "React.js", "Next.js",
+    "Python", "FastAPI", "Django", "Flask", "Playwright",
+    "REST APIs", "MySQL", "MongoDB", "PostgreSQL", "SQL", "Sequelize", "JWT", "OAuth", "Google OAuth",
+    "Stripe", "Payment integrations", "Subscriptions", "RBAC", "Admin panels",
+    "Dashboards", "Database design", "Transactional workflows", "Webhooks", "Automation", "Docker", "Git", "Postman"
+  ],
+  "adjacent_technologies": [
+    "AWS", "Redis", "AI API integration", "LLM", "n8n", "Zapier"
+  ],
+  "gap_technologies": [
+    "n8n specialist-only", "LangChain specialist-only", "Deep AI/LLM agent engineering",
+    "Fine-tuning", "LlamaIndex"
+  ],
+  "out_of_scope_technologies": [
+    "Machine learning research", "PyTorch deep learning model training", "TensorFlow",
+    "Computer vision", "Embedded systems", "Firmware", "C++ graphics",
+    "iOS Swift native", "Android Kotlin native", "Flutter-only", "Graphic design"
+  ],
+  "proof_of_work_note": "Used by reply drafts to mention relevant work. Seeded from the local stripe-webhook-reliability README on 2026-11-30: edit, add your own projects, or delete anything you cannot back up.",
+  "proof_of_work": [
+    {
+      "keywords": ["stripe", "webhook", "payment", "billing", "subscription", "invoice", "checkout", "idempoten", "duplicate charge"],
+      "line": "I built a Stripe webhook service in Node/TypeScript with raw-body signature verification, database-backed idempotency, out-of-order event protection and retries with dead-letter replay."
+    }
+  ]
+}

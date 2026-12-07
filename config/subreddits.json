@@ -1,0 +1,48 @@
+{
+  "direct_opportunities": [
+    { "name": "developers_hire", "tier": "benchmark", "category": "DIRECT_OPPORTUNITY", "initial_window_days": 30 },
+    { "name": "FullStackDevelopers", "tier": "high_signal", "category": "DIRECT_OPPORTUNITY", "initial_window_days": 30 },
+    { "name": "hiredev", "tier": "high_signal", "category": "DIRECT_OPPORTUNITY", "initial_window_days": 30 },
+    { "name": "forhire", "tier": "high_volume_filtered", "category": "DIRECT_OPPORTUNITY", "initial_window_days": 14 },
+    { "name": "javascriptjobs", "tier": "niche_dev_jobs", "category": "DIRECT_OPPORTUNITY", "initial_window_days": 30 },
+    { "name": "remotejs", "tier": "niche_dev_jobs", "category": "DIRECT_OPPORTUNITY", "initial_window_days": 30 },
+    { "name": "WebDeveloperJobs", "tier": "niche_dev_jobs", "category": "DIRECT_OPPORTUNITY", "initial_window_days": 30 },
+    { "name": "PythonJobs", "tier": "niche_dev_jobs", "category": "DIRECT_OPPORTUNITY", "initial_window_days": 30 }
+  ],
+  "buyer_pain": [
+    { "name": "smallbusiness", "tier": "high_volume", "category": "BUYER_PAIN", "initial_window_days": 30 },
+    { "name": "Entrepreneur", "tier": "high_volume", "category": "BUYER_PAIN", "initial_window_days": 30 },
+    { "name": "sweatystartup", "tier": "medium_volume", "category": "BUYER_PAIN", "initial_window_days": 90 },
+    { "name": "NoCode", "tier": "focused_automation", "category": "BUYER_PAIN", "initial_window_days": 90 },
+    { "name": "Zapier", "tier": "focused_automation", "category": "BUYER_PAIN", "initial_window_days": 90 },
+    { "name": "SaaS", "tier": "medium_volume", "category": "BUYER_PAIN", "initial_window_days": 30 },
+    { "name": "n8n", "tier": "high_signal_automation", "category": "BUYER_PAIN", "initial_window_days": 30 },
+    { "name": "shopify", "tier": "vertical_b2b", "category": "BUYER_PAIN", "initial_window_days": 14 },
+    { "name": "ecommerce", "tier": "vertical_b2b", "category": "BUYER_PAIN", "initial_window_days": 14 },
+    { "name": "msp", "tier": "vertical_b2b", "category": "BUYER_PAIN", "initial_window_days": 30 },
+    { "name": "realestate", "tier": "vertical_b2b", "category": "BUYER_PAIN", "initial_window_days": 30 },
+    { "name": "logistics", "tier": "vertical_b2b", "category": "BUYER_PAIN", "initial_window_days": 30 },
+    { "name": "Bookkeeping", "tier": "vertical_b2b", "category": "BUYER_PAIN", "initial_window_days": 30 },
+    { "name": "b2b_sales", "tier": "vertical_b2b", "category": "BUYER_PAIN", "initial_window_days": 30 },
+    { "name": "LeadGeneration", "tier": "vertical_b2b", "category": "BUYER_PAIN", "initial_window_days": 30 },
+    { "name": "lovable", "tier": "ai_app_rescue", "category": "BUYER_PAIN", "initial_window_days": 21 },
+    { "name": "replit", "tier": "ai_app_rescue", "category": "BUYER_PAIN", "initial_window_days": 21 },
+    { "name": "vibecoding", "tier": "ai_app_rescue", "category": "BUYER_PAIN", "initial_window_days": 21 }
+  ],
+  "career_intelligence": [
+    { "name": "developersIndia", "tier": "high_volume", "category": "CAREER_INTELLIGENCE", "initial_window_days": 14 },
+    { "name": "IndianDevelopers", "tier": "low_volume", "category": "CAREER_INTELLIGENCE", "initial_window_days": 90 },
+    { "name": "ExperiencedDevs", "tier": "medium_volume", "category": "CAREER_INTELLIGENCE", "initial_window_days": 30 },
+    { "name": "cscareerquestions", "tier": "high_volume", "category": "CAREER_INTELLIGENCE", "initial_window_days": 14 }
+  ],
+  "equity_intelligence": [
+    { "name": "indiagrowthstocks", "tier": "high_signal_fundamental", "category": "EQUITY_INTELLIGENCE", "initial_window_days": 365 }
+  ],
+  "expansion_registry": [
+    "Construction", "Contractor", "HVAC", "electricians", "Plumbing",
+    "sales", "CRM", "HubSpot", "salesforce", "QuickBooks", "Accounting", "CFO",
+    "reactjs", "node", "typescript", "javascript", "backend", "frontend",
+    "remotework", "startups", "SideProject", "indiehackers",
+    "AIAgents", "AI_Agents", "LocalLLaMA", "LLMDevs"
+  ]
+}

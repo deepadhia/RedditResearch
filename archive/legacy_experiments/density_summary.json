@@ -1,0 +1,93 @@
+[
+  {
+    "subreddit": "reactjs",
+    "total": 100,
+    "hiring_posts": 0,
+    "paid_freelance": 0,
+    "node_react_hiring": 0,
+    "recency_span_days": 7.5,
+    "newest_date": "2026-09-29",
+    "oldest_date": "2026-09-21",
+    "weekend_suitable": 0,
+    "paid_relevant": 0,
+    "target_density_pct": 0.0
+  },
+  {
+    "subreddit": "node",
+    "total": 100,
+    "hiring_posts": 0,
+    "paid_freelance": 0,
+    "node_react_hiring": 0,
+    "recency_span_days": 10.7,
+    "newest_date": "2026-09-29",
+    "oldest_date": "2026-09-18",
+    "weekend_suitable": 0,
+    "paid_relevant": 0,
+    "target_density_pct": 0.0
+  },
+  {
+    "subreddit": "webdev",
+    "total": 100,
+    "hiring_posts": 0,
+    "paid_freelance": 0,
+    "node_react_hiring": 0,
+    "recency_span_days": 1.1,
+    "newest_date": "2026-09-29",
+    "oldest_date": "2026-09-28",
+    "weekend_suitable": 0,
+    "paid_relevant": 0,
+    "target_density_pct": 0.0
+  },
+  {
+    "subreddit": "remotejs",
+    "total": 100,
+    "hiring_posts": 35,
+    "paid_freelance": 32,
+    "node_react_hiring": 13,
+    "recency_span_days": 70.9,
+    "newest_date": "2026-09-28",
+    "oldest_date": "2026-07-20",
+    "weekend_suitable": 13,
+    "paid_relevant": 18,
+    "target_density_pct": 18.0
+  },
+  {
+    "subreddit": "jobbit",
+    "total": 100,
+    "hiring_posts": 99,
+    "paid_freelance": 95,
+    "node_react_hiring": 8,
+    "recency_span_days": 48.7,
+    "newest_date": "2026-09-29",
+    "oldest_date": "2026-08-11",
+    "weekend_suitable": 6,
+    "paid_relevant": 12,
+    "target_density_pct": 12.0
+  },
+  {
+    "subreddit": "freelance_forhire",
+    "total": 100,
+    "hiring_posts": 44,
+    "paid_freelance": 40,
+    "node_react_hiring": 1,
+    "recency_span_days": 0.4,
+    "newest_date": "2026-07-13",
+    "oldest_date": "2026-07-13",
+    "weekend_suitable": 6,
+    "paid_relevant": 1,
+    "target_density_pct": 1.0
+  },
+  {
+    "subreddit": "developers_hire",
+    "total": 100,
+    "hiring_posts": 10,
+    "paid_freelance": 10,
+    "node_react_hiring": 3,
+    "recency_span_days": 3.5,
+    "newest_date": "2026-09-29",
+    "oldest_date": "2026-09-25",
+    "weekend_suitable": 4,
+    "paid_relevant": 5,
+    "target_density_pct": 5.0
+  }
+]

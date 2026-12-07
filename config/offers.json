@@ -1,0 +1,55 @@
+{
+  "_note": "Fixed-scope services the daily queue matches to real operator posts. Prices are STARTING POINTS chosen on 2026-12-02 for a first few clients (about two small jobs a month reaches the 1,00,000 INR/month target at ~87 INR/USD). Edit names, scope, prices and timelines; delete any you do not want to sell. Categories are the problem categories in src/intelligence/reply_drafts.py.",
+  "offers": [
+    {
+      "id": "payments_fix",
+      "name": "Payment & webhook reliability fix",
+      "categories": ["payments_billing", "payouts_batch"],
+      "keywords": ["stripe", "webhook", "duplicate charge", "double charge", "razorpay", "paypal", "checkout", "payout", "wire transfer", "bank portal", "failed payment", "recurring billing", "payment link", "reconcil"],
+      "promise": "find why payments or webhooks go missing, duplicate or fail, then fix it with idempotency, retries and alerts",
+      "deliverable": "a short written diagnosis, the fix deployed, and a failure alert so you hear about problems before customers do",
+      "price_usd": [300, 900],
+      "days": "3-7 days"
+    },
+    {
+      "id": "order_sync",
+      "name": "Order & inventory sync",
+      "categories": ["order_inventory", "integration_sync"],
+      "keywords": ["shopify", "inventory", "orders", "stock", "bundle", "sync", "3pl", "shipstation", "royal mail", "amazon", "ebay", "woocommerce", "fulfil"],
+      "promise": "make one system the source of truth for orders and stock and keep the others in sync automatically, bundles included",
+      "deliverable": "a sync service with a mismatch report, retries, and an alert when something cannot be matched",
+      "price_usd": [400, 1200],
+      "days": "1-2 weeks"
+    },
+    {
+      "id": "sheet_to_tool",
+      "name": "Spreadsheet / Zapier chain to a small internal tool",
+      "categories": ["spreadsheet_to_app", "automation_workflow", "reporting_dashboards"],
+      "keywords": ["spreadsheet", "google sheets", "excel", "zapier", "zaps", "manual", "csv", "copy paste", "dashboard", "report", "airtable", "n8n"],
+      "promise": "replace the fragile sheet-plus-automations setup with a small, reliable tool your team can use, keeping the data you already have",
+      "deliverable": "a hosted form/app or scheduled job over a real database, a simple dashboard, and failure alerts",
+      "price_usd": [500, 1500],
+      "days": "1-2 weeks"
+    },
+    {
+      "id": "ai_extraction",
+      "name": "AI document & data extraction into your tools",
+      "categories": ["scraping_data"],
+      "keywords": ["pdf", "invoice", "receipt", "extract", "data entry", "quickbooks", "xero", "documents", "parse", "emails"],
+      "promise": "pull the data you now retype (invoices, PDFs, emails) into your accounting or ops tool automatically, with a review step for anything uncertain",
+      "deliverable": "an extraction pipeline using an LLM API, a review queue for low-confidence fields, and an export into your system",
+      "price_usd": [300, 1000],
+      "days": "1 week"
+    },
+    {
+      "id": "vibe_rescue",
+      "name": "AI-built app rescue (Lovable / Replit / Bolt / Cursor)",
+      "categories": ["outage_rescue"],
+      "keywords": ["lovable", "replit", "bolt", "cursor", "vibe", "supabase", "deploy", "auth", "broken", "production", "security"],
+      "promise": "take an app built with an AI builder and make it production-safe: fix the broken parts, secure auth and data access, and deploy it properly",
+      "deliverable": "a list of what was wrong, the fixes, row-level security / auth checks, and a repeatable deploy",
+      "price_usd": [250, 900],
+      "days": "2-7 days"
+    }
+  ]
+}
